@@ -1,134 +1,280 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Abhilash S | Gold Saving Plan Marketing & Sales Training</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0B0D12',
+            gold: '#D4A238',
+            goldlight: '#F3D27A',
+          },
+        },
+      },
+    };
+  </script>
 </head>
-<body class="bg-stone-950 text-stone-100 font-sans antialiased">
-  <header class="border-b border-amber-500/20 bg-stone-950/90 sticky top-0 z-30">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-      <div>
-        <p class="text-xs uppercase tracking-[0.25em] text-amber-400">India • Gold Marketing</p>
-        <h1 class="text-xl font-bold text-white">Abhilash S</h1>
-      </div>
-      <a href="#contact" class="px-4 py-2 rounded-lg bg-amber-500 text-stone-950 font-semibold text-sm hover:bg-amber-400 transition">
-        Book Training
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-200 selection:text-slate-950">
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-lg bg-obsidian text-amber-400 font-display font-bold flex items-center justify-center text-sm">A</span>
+        <div>
+          <span class="font-display font-bold text-slate-950 tracking-tight block leading-none">Abhilash S</span>
+          <span class="text-[11px] text-slate-500">Gold Marketing • India</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#training" class="hover:text-slate-950 transition">Training</a>
+        <a href="#calculator" class="hover:text-slate-950 transition">Calculator</a>
+        <a href="#contact" class="hover:text-slate-950 transition">Contact</a>
+      </nav>
+      <a href="#contact" class="px-4 py-2 rounded-lg bg-obsidian text-amber-300 text-sm font-semibold hover:bg-slate-800 transition">
+        Book Session
       </a>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-6 py-16 space-y-16">
-    <section class="grid md:grid-cols-2 gap-10 items-center">
-      <div class="space-y-5">
-        <span class="inline-block px-3 py-1 rounded-full text-xs bg-amber-500/15 text-amber-300 border border-amber-500/30">
-          Gold Saving Plan Specialist
-        </span>
-        <h2 class="text-4xl md:text-5xl font-bold leading-tight text-white">
-          Sell Gold Saving Plans. Train High-Closure Teams.
-        </h2>
-        <p class="text-stone-300 leading-relaxed">
-          I help jewellery brands and marketing teams grow recurring gold saving enrollments while training Sales Executives and Business Development Officers (BDOs) to convert leads with trust.
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-16 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100/80 text-amber-900 text-xs font-semibold border border-amber-300/60">
+          <span>Gold Saving Plan Specialist</span>
+          <span>•</span>
+          <span>Sales & BDO Trainer</span>
+        </div>
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-slate-950 leading-[1.08]">
+          Scale Gold Saving Plans. <span class="text-amber-600">Train High-Closure Teams.</span>
+        </h1>
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+          I’m Abhilash S from India—focused on promoting and selling recurring Gold Saving Plans while training Sales Executives and Business Development Officers (BDOs) to convert walk-ins, calls, and field leads with confidence.
         </p>
-        <div class="flex flex-wrap gap-3 pt-2">
-          <a href="#programs" class="px-5 py-3 rounded-xl bg-amber-500 text-stone-950 font-semibold hover:bg-amber-400 transition">
-            Explore Programs
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="#calculator" class="px-5 py-3 rounded-xl bg-obsidian text-white font-semibold text-sm hover:bg-slate-800 transition">
+            Projection Calculator
           </a>
-          <a href="#calculator" class="px-5 py-3 rounded-xl border border-stone-700 text-stone-200 hover:border-amber-400 transition">
-            Target Calculator
+          <a href="#training" class="px-5 py-3 rounded-xl bg-white text-slate-900 border border-slate-300 font-semibold text-sm hover:border-slate-400 transition">
+            View Blueprints
           </a>
         </div>
       </div>
 
-      <div class="rounded-2xl border border-amber-500/25 bg-stone-900 p-6 space-y-4">
-        <p class="text-sm text-amber-300 font-medium">Core Focus Areas</p>
-        <ul class="space-y-3 text-sm text-stone-200">
-          <li class="p-3 rounded-xl bg-stone-950/70 border border-stone-800">
-            <strong>Gold Saving Plan Promotion:</strong> Local & digital acquisition campaigns for monthly schemes.
-          </li>
-          <li class="p-3 rounded-xl bg-stone-950/70 border border-stone-800">
-            <strong>Sales Executive Training:</strong> Objection handling, scheme pitching, and walk-in conversion.
-          </li>
-          <li class="p-3 rounded-xl bg-stone-950/70 border border-stone-800">
-            <strong>BDO Coaching:</strong> Corporate tie-ups, field activation, and renewal retention.
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="programs" class="grid md:grid-cols-3 gap-6">
-      <div class="p-6 rounded-2xl bg-stone-900 border border-stone-800">
-        <h3 class="text-lg font-semibold text-amber-300">Scheme Launch & Sales</h3>
-        <p class="mt-2 text-sm text-stone-300">Structured scripts, festival hooks, and referral loops for 11-month and flexi gold plans.</p>
-      </div>
-      <div class="p-6 rounded-2xl bg-stone-900 border border-stone-800">
-        <h3 class="text-lg font-semibold text-amber-300">Sales Executive Bootcamp</h3>
-        <p class="mt-2 text-sm text-stone-300">Roleplays on purity trust, making-charge clarity, and closing on the first call.</p>
-      </div>
-      <div class="p-6 rounded-2xl bg-stone-900 border border-stone-800">
-        <h3 class="text-lg font-semibold text-amber-300">BDO Field Playbook</h3>
-        <p class="mt-2 text-sm text-stone-300">Territory planning, daily follow-up trackers, and maturity-to-jewellery upgrade workflows.</p>
-      </div>
-    </section>
-
-    <section id="calculator" class="p-8 rounded-2xl bg-stone-900 border border-amber-500/25 space-y-5">
-      <h3 class="text-2xl font-bold text-white">Monthly Enrollment Projection</h3>
-      <div class="grid md:grid-cols-2 gap-6 items-center">
-        <div class="space-y-4">
-          <label class="block text-sm text-stone-300">
-            Active Sales Executives / BDOs: <span id="teamVal" class="text-amber-400 font-bold">10</span>
-            <input id="teamInput" type="range" min="1" max="100" value="10" class="w-full mt-2 accent-amber-500" />
-          </label>
-          <label class="block text-sm text-stone-300">
-            Avg. Monthly Installment (₹): <span id="amtVal" class="text-amber-400 font-bold">5,000</span>
-            <input id="amtInput" type="range" min="1000" max="50000" step="1000" value="5000" class="w-full mt-2 accent-amber-500" />
-          </label>
-        </div>
-        <div class="p-6 rounded-xl bg-stone-950 border border-stone-800">
-          <p class="text-xs uppercase tracking-wider text-stone-400">Estimated Monthly Collection (15 signups/member)</p>
-          <p id="totalOut" class="text-3xl font-bold text-amber-400 mt-2">₹7,50,000</p>
+      <!-- Bento KPI Card -->
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl bg-obsidian text-white p-6 sm:p-7 shadow-xl border border-amber-500/20 space-y-5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs uppercase tracking-[0.2em] text-amber-400 font-semibold">Impact Snapshot</span>
+            <span class="text-xs px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-300">Gold Schemes</span>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+              <p class="text-2xl font-display font-bold text-amber-400">11-Mo & Flexi</p>
+              <p class="text-xs text-slate-300 mt-1">Enrollment & renewal playbooks</p>
+            </div>
+            <div class="p-4 rounded-xl bg-white/5 border border-white/10">
+              <p class="text-2xl font-display font-bold text-white">Sales + BDO</p>
+              <p class="text-xs text-slate-300 mt-1">Roleplay & field conversion</p>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-gradient-to-r from-amber-500/20 to-amber-300/10 border border-amber-400/30">
+            <p class="text-sm font-medium text-amber-200">Core focus areas</p>
+            <p class="text-xs text-slate-200 mt-1">Purity trust scripts, making-charge clarity, festival acquisition drives, and maturity-to-jewellery upgrades.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="p-8 rounded-2xl bg-stone-900 border border-stone-800 space-y-4">
-      <h3 class="text-2xl font-bold text-white">Contact Abhilash S</h3>
-      <form id="inquiryForm" class="grid md:grid-cols-2 gap-4">
-        <input required type="text" placeholder="Your Name / Jewellery Brand" class="px-4 py-3 rounded-xl bg-stone-950 border border-stone-700 text-white" />
-        <input required type="tel" placeholder="Phone / WhatsApp Number" class="px-4 py-3 rounded-xl bg-stone-950 border border-stone-700 text-white" />
-        <textarea required rows="3" placeholder="Tell me about your team size or gold saving plan goals..." class="md:col-span-2 px-4 py-3 rounded-xl bg-stone-950 border border-stone-700 text-white"></textarea>
-        <button type="submit" class="md:col-span-2 py-3 rounded-xl bg-amber-500 text-stone-950 font-semibold hover:bg-amber-400 transition">
-          Send Inquiry
-        </button>
-      </form>
-      <p id="formMsg" class="text-sm text-emerald-400 hidden">Thanks! Your inquiry has been noted for follow-up.</p>
+    <!-- Interactive Training Blueprints -->
+    <section id="training" class="bg-white border-y border-slate-200/80 py-16">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 space-y-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <p class="text-xs uppercase tracking-[0.2em] text-amber-700 font-semibold">Training Blueprints</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-950 mt-1">Built for Real Gold Saving Teams</h2>
+          </div>
+          <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200 self-start">
+            <button id="tabExec" type="button" class="px-4 py-2 rounded-lg text-sm font-semibold bg-obsidian text-white transition">
+              Sales Executives
+            </button>
+            <button id="tabBdo" type="button" class="px-4 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-slate-950 transition">
+              BDOs
+            </button>
+          </div>
+        </div>
+
+        <div id="blueprintGrid" class="grid md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Dark Obsidian Gold Saving Plan Calculator -->
+    <section id="calculator" class="bg-obsidian text-white py-16">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 space-y-5">
+          <p class="text-xs uppercase tracking-[0.2em] text-amber-400 font-semibold">Enrollment Calculator</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold">Monthly Gold Saving Collection Estimator</h2>
+          <p class="text-slate-300 text-sm sm:text-base">
+            Model your team’s monthly recurring inflow assuming an average of 15 active scheme signups per team member.
+          </p>
+          <div class="space-y-4 pt-2">
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="text-slate-300">Sales Executives & BDOs</span>
+                <span id="teamLabel" class="font-semibold text-amber-400">12</span>
+              </div>
+              <input id="teamRange" type="range" min="1" max="150" value="12" class="w-full accent-amber-400" />
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="text-slate-300">Average Monthly Installment (₹)</span>
+                <span id="installmentLabel" class="font-semibold text-amber-400">₹5,000</span>
+              </div>
+              <input id="installmentRange" type="range" min="1000" max="50000" step="1000" value="5000" class="w-full accent-amber-400" />
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 rounded-2xl bg-white/5 border border-amber-400/25 p-7 space-y-5">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-slate-400">Estimated Monthly Collection</p>
+            <p id="monthlyTotal" class="font-display text-4xl sm:text-5xl font-bold text-amber-400 mt-1">₹9,00,000</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 pt-2 border-t border-white/10">
+            <div>
+              <p class="text-xs text-slate-400">Projected Signups / Month</p>
+              <p id="signupTotal" class="text-xl font-bold text-white mt-0.5">180</p>
+            </div>
+            <div>
+              <p class="text-xs text-slate-400">11-Month Cycle Value</p>
+              <p id="cycleTotal" class="text-xl font-bold text-emerald-300 mt-0.5">₹99,00,000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-4xl mx-auto px-5 sm:px-8 py-16">
+      <div class="rounded-2xl bg-white border border-slate-200 p-7 sm:p-10 shadow-sm space-y-6">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-amber-700 font-semibold">Direct Booking</p>
+          <h2 class="font-display text-3xl font-bold text-slate-950 mt-1">Work With Abhilash S</h2>
+          <p class="text-slate-600 text-sm mt-1">Share your brand details, team size, or gold saving plan promotion goals.</p>
+        </div>
+        <form id="bookingForm" class="grid sm:grid-cols-2 gap-4">
+          <input required type="text" placeholder="Your Name / Jewellery Brand" class="px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-600" />
+          <input required type="tel" placeholder="Phone / WhatsApp Number" class="px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-600" />
+          <select class="sm:col-span-2 px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-amber-600">
+            <option>Gold Saving Plan Marketing & Launch</option>
+            <option>Sales Executive Training</option>
+            <option>BDO Field & Acquisition Coaching</option>
+          </select>
+          <textarea required rows="3" placeholder="City, team count, and target timeline..." class="sm:col-span-2 px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-600"></textarea>
+          <button type="submit" class="sm:col-span-2 py-3.5 rounded-xl bg-obsidian text-amber-300 font-semibold text-sm hover:bg-slate-800 transition">
+            Request Callback
+          </button>
+        </form>
+        <div id="bookingToast" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm font-medium">
+          Inquiry noted. Replace this form handler later with WhatsApp or Formspree to receive live messages.
+        </div>
+      </div>
     </section>
   </main>
 
+  <footer class="border-t border-slate-200 bg-white py-8 text-center text-xs text-slate-500">
+    © 2026 Abhilash S • Gold Saving Plan Marketing & Sales Training (India)
+  </footer>
+
   <script>
-    const teamInput = document.getElementById('teamInput');
-    const amtInput = document.getElementById('amtInput');
-    const teamVal = document.getElementById('teamVal');
-    const amtVal = document.getElementById('amtVal');
-    const totalOut = document.getElementById('totalOut');
+    const blueprints = {
+      exec: [
+        { title: 'Walk-In & Call Pitch', desc: 'Simple, compliant framing for monthly gold saving schemes without confusing jargon.' },
+        { title: 'Objection Handling', desc: 'Practical answers on making charges, gold-rate fluctuations, and lock-in rules.' },
+        { title: 'Same-Day Closure', desc: 'Structured follow-up cadence via WhatsApp and phone to turn warm leads into signups.' },
+      ],
+      bdo: [
+        { title: 'Territory & Micro-Markets', desc: 'Mapping residential clusters, local associations, and referral partners for steady signups.' },
+        { title: 'Corporate & Group Drives', desc: 'Pitching gold saving benefits to salaried teams and community groups.' },
+        { title: 'Retention & Upgrades', desc: 'Tracking renewals and guiding maturing customers toward higher-ticket jewellery purchases.' },
+      ],
+    };
+
+    const grid = document.getElementById('blueprintGrid');
+    const tabExec = document.getElementById('tabExec');
+    const tabBdo = document.getElementById('tabBdo');
+
+    function renderBlueprints(mode) {
+      grid.innerHTML = blueprints[mode].map((item, idx) => `
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+          <span class="text-xs font-bold text-amber-700">0${idx + 1}</span>
+          <h3 class="font-display text-lg font-bold text-slate-950">${item.title}</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">${item.desc}</p>
+        </div>
+      `).join('');
+    }
+
+    tabExec.addEventListener('click', () => {
+      tabExec.className = 'px-4 py-2 rounded-lg text-sm font-semibold bg-obsidian text-white transition';
+      tabBdo.className = 'px-4 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-slate-950 transition';
+      renderBlueprints('exec');
+    });
+
+    tabBdo.addEventListener('click', () => {
+      tabBdo.className = 'px-4 py-2 rounded-lg text-sm font-semibold bg-obsidian text-white transition';
+      tabExec.className = 'px-4 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-slate-950 transition';
+      renderBlueprints('bdo');
+    });
+
+    const teamRange = document.getElementById('teamRange');
+    const installmentRange = document.getElementById('installmentRange');
+    const teamLabel = document.getElementById('teamLabel');
+    const installmentLabel = document.getElementById('installmentLabel');
+    const monthlyTotal = document.getElementById('monthlyTotal');
+    const signupTotal = document.getElementById('signupTotal');
+    const cycleTotal = document.getElementById('cycleTotal');
+
+    function formatINR(num) {
+      return '₹' + Math.round(num).toLocaleString('en-IN');
+    }
 
     function updateCalc() {
-      const team = Number(teamInput.value);
-      const amt = Number(amtInput.value);
-      teamVal.textContent = team;
-      amtVal.textContent = amt.toLocaleString('en-IN');
-      const total = team * 15 * amt;
-      totalOut.textContent = '₹' + total.toLocaleString('en-IN');
-    }
-    teamInput.addEventListener('input', updateCalc);
-    amtInput.addEventListener('input', updateCalc);
+      const team = Number(teamRange.value);
+      const installment = Number(installmentRange.value);
+      const signups = team * 15;
+      const monthly = signups * installment;
+      const cycle = monthly * 11;
 
-    document.getElementById('inquiryForm').addEventListener('submit', (e) => {
+      teamLabel.textContent = team;
+      installmentLabel.textContent = formatINR(installment);
+      signupTotal.textContent = signups.toLocaleString('en-IN');
+      monthlyTotal.textContent = formatINR(monthly);
+      cycleTotal.textContent = formatINR(cycle);
+    }
+
+    teamRange.addEventListener('input', updateCalc);
+    installmentRange.addEventListener('input', updateCalc);
+
+    document.getElementById('bookingForm').addEventListener('submit', (e) => {
       e.preventDefault();
-      document.getElementById('formMsg').classList.remove('hidden');
+      document.getElementById('bookingToast').classList.remove('hidden');
       e.target.reset();
     });
+
+    renderBlueprints('exec');
+    updateCalc();
   </script>
 </body>
 </html>
