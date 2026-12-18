@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhilash Sudevan | Gold Saving Plan Sales Trainer &amp; Mentor</title>
+  <title>Abhilash Sudevan | Gold Saving Plan Sales Trainer &amp; Field Mentor</title>
   <meta
     name="description"
-    content="Abhilash Sudevan provides practical Gold Saving Plan sales training, pitch scripts, BDO coaching, and daily field support for sales executives and partners in Kerala and India."
+    content="Join Abhilash Sudevan for practical Gold Saving Plan sales training, pitch scripts, BDO coaching, and daily field support for performance-based income across Kerala and India."
   />
   <meta
     name="keywords"
-    content="Abhilash Sudevan, Abhilash S, Gold Saving Plan Sales Trainer, BDO Coaching Kerala, Sales Executive Training, Field Sales Mentor"
+    content="Abhilash Sudevan, Abhilash S, Gold Saving Plan Sales Trainer, BDO Coaching Kerala, Sales Executive Training, Field Sales Support"
   />
   <meta name="robots" content="index, follow" />
   <link
@@ -18,12 +18,12 @@
     href="https://abhilashsudevanoffice-stack.github.io/abhilashs/"
   />
 
-  <!-- Open Graph -->
+  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Abhilash Sudevan | Gold Saving Plan Sales Trainer" />
   <meta
     property="og:description"
-    content="Training, pitch scripts, and daily field support for Sales Executives, BDOs, and Gold Saving Plan partners."
+    content="Practical training, scripts, and field support for Sales Executives, BDOs, and Gold Saving Plan partners."
   />
   <meta
     property="og:url"
@@ -47,7 +47,7 @@
         "addressCountry": "IN"
       },
       "sameAs": [
-        "https://www.instagram.com/abhilashs_official/"
+        "https://www.instagram.com/abhilashs_official?jplx=MTNzdzU4NDVtMmdyOA=="
       ]
     }
   </script>
@@ -70,6 +70,10 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
@@ -80,9 +84,9 @@
 
     .container {
       width: 100%;
-      max-width: 920px;
+      max-width: 960px;
       margin: 0 auto;
-      padding: 28px 20px 64px;
+      padding: 20px 18px 64px;
     }
 
     header {
@@ -91,7 +95,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      padding-bottom: 24px;
+      padding-bottom: 18px;
       border-bottom: 1px solid var(--border);
     }
 
@@ -102,24 +106,25 @@
       font-size: 1rem;
     }
 
-    .nav-links {
+    nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 14px;
       font-size: 0.92rem;
     }
 
-    .nav-links a {
+    nav a {
       color: var(--muted);
       text-decoration: none;
+      padding: 6px 2px;
     }
 
-    .nav-links a:hover {
+    nav a:hover {
       color: var(--gold);
     }
 
     .hero {
-      padding: 48px 0 36px;
+      padding: 40px 0 28px;
     }
 
     .badge {
@@ -131,39 +136,42 @@
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 600;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     h1 {
-      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      font-size: clamp(1.85rem, 5vw, 2.9rem);
       line-height: 1.18;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       font-weight: 700;
     }
 
     .lead {
       color: var(--muted);
-      font-size: 1.05rem;
-      max-width: 720px;
-      margin-bottom: 28px;
+      font-size: 1.04rem;
+      max-width: 740px;
+      margin-bottom: 24px;
     }
 
     .cta-row {
-      display: flex;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 12px;
+      max-width: 680px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 12px 20px;
+      min-height: 46px;
+      padding: 12px 18px;
       border-radius: 10px;
       font-weight: 600;
       font-size: 0.95rem;
       text-decoration: none;
       border: 1px solid transparent;
+      text-align: center;
     }
 
     .btn-primary {
@@ -182,18 +190,17 @@
     }
 
     section {
-      margin-top: 40px;
+      margin-top: 38px;
     }
 
     h2 {
       font-size: 1.35rem;
       margin-bottom: 14px;
-      color: var(--text);
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 16px;
     }
 
@@ -215,6 +222,44 @@
       font-size: 0.94rem;
     }
 
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+
+    .step-num {
+      display: inline-block;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-bottom: 6px;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    details {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    details p {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
     .notice {
       background: var(--surface);
       border-left: 4px solid var(--gold);
@@ -228,7 +273,7 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 24px;
+      padding: 22px;
       display: grid;
       gap: 10px;
     }
@@ -256,12 +301,13 @@
   <div class="container">
     <header>
       <div class="brand">ABHILASH SUDEVAN</div>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#programs">Training</a>
-        <a href="#audience">Who It's For</a>
+      <nav aria-label="Primary">
+        <a href="#benefits">Benefits</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
         <a
-          href="https://www.instagram.com/abhilashs_official/"
+          href="https://www.instagram.com/abhilashs_official?jplx=MTNzdzU4NDVtMmdyOA=="
           target="_blank"
           rel="noopener noreferrer"
           >Instagram</a
@@ -271,98 +317,117 @@
 
     <main>
       <section class="hero">
-        <span class="badge">Gold Saving Plan Sales Training &amp; Field Mentorship</span>
-        <h1>Abhilash Sudevan — Practical Sales Coaching for Gold Saving Plans</h1>
+        <span class="badge">Gold Saving Plan Sales Training &amp; Mentorship</span>
+        <h1>Build Performance-Based Income by Promoting Gold Saving Plans</h1>
         <p class="lead">
-          Structured training, pitch scripts, objection handling, and daily field support for
-          Sales Executives, BDOs, and partners building performance-based income through Gold
-          Saving Plan promotions across Kerala and India.
+          I am <strong>Abhilash Sudevan</strong> (Abhilash S). I mentor Sales Executives, BDOs, and
+          aspiring field partners with practical scripts, objection handling, and daily support so
+          you can grow with confidence.
         </p>
         <div class="cta-row">
           <a
             class="btn btn-primary"
-            href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%20would%20like%20details%20about%20Gold%20Saving%20Plan%20sales%20training."
+            href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%20want%20to%20know%20about%20Gold%20Saving%20Plan%20training%20and%20support."
             target="_blank"
             rel="noopener noreferrer"
-            >Connect on WhatsApp</a
+            >Start on WhatsApp</a
           >
           <a
             class="btn btn-secondary"
-            href="https://www.instagram.com/abhilashs_official/"
+            href="https://www.instagram.com/abhilashs_official?jplx=MTNzdzU4NDVtMmdyOA=="
             target="_blank"
             rel="noopener noreferrer"
-            >Follow @abhilashs_official</a
+            >Visit Instagram (@abhilashs_official)</a
           >
         </div>
       </section>
 
-      <section id="programs">
-        <h2>What You Get</h2>
+      <section id="benefits">
+        <h2>Why People Connect With This Mentorship</h2>
         <div class="grid">
           <article class="card">
-            <h3>Field &amp; Walk-In Scripts</h3>
+            <h3>Ready-to-Use Pitch Scripts</h3>
             <p>
-              Clear opening lines, customer discovery questions, and ethical objection handling for
-              recurring gold schemes.
+              Simple openings, WhatsApp follow-ups, and clear answers for recurring gold saving
+              plan questions.
             </p>
           </article>
           <article class="card">
-            <h3>BDO &amp; Team Coaching</h3>
+            <h3>BDO &amp; Field Coaching</h3>
             <p>
-              Territory planning, daily follow-up routines, renewal reminders, and structured
-              conversion reviews.
+              Daily territory planning, walk-in framing, renewal tracking, and structured review
+              sessions.
             </p>
           </article>
           <article class="card">
-            <h3>Ongoing Mentor Support</h3>
+            <h3>Beginner-Friendly Guidance</h3>
             <p>
-              Practical guidance on real field scenarios so new and experienced associates can
-              communicate transparently.
+              Step-by-step mentorship for new partners as well as experienced executives aiming for
+              consistent conversions.
             </p>
           </article>
         </div>
       </section>
 
-      <section id="audience">
-        <h2>Who This Is For</h2>
-        <div class="grid">
+      <section id="how-it-works">
+        <h2>How to Get Started</h2>
+        <div class="steps">
           <article class="card">
-            <h3>Aspiring Field Partners</h3>
-            <p>
-              Individuals looking to build commission or performance-based earnings by promoting
-              Gold Saving Plans with proper guidance.
-            </p>
+            <span class="step-num">STEP 01</span>
+            <h3>Reach Out</h3>
+            <p>Message on WhatsApp or check daily training clips on Instagram.</p>
           </article>
           <article class="card">
-            <h3>Sales Executives &amp; BDOs</h3>
-            <p>
-              Professionals aiming to improve enrollment consistency, follow-up discipline, and
-              customer trust.
-            </p>
+            <span class="step-num">STEP 02</span>
+            <h3>Learn the Basics</h3>
+            <p>Understand transparent scheme communication, compliance, and objection handling.</p>
           </article>
+          <article class="card">
+            <span class="step-num">STEP 03</span>
+            <h3>Execute &amp; Review</h3>
+            <p>Apply field routines consistently and refine your pitch with mentor feedback.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Do I need prior sales experience to start?</summary>
+            <p>
+              Prior experience helps, but structured scripts and daily field guidance make it
+              easier for motivated beginners to learn ethical customer conversations.
+            </p>
+          </details>
+          <details>
+            <summary>Is there a fixed salary or guaranteed income?</summary>
+            <p>
+              No. Earnings and incentives are performance-based and depend on your effort,
+              compliance, and the enrolling institution's terms.
+            </p>
+          </details>
         </div>
       </section>
 
       <section>
         <div class="notice">
-          <strong>Transparency Note:</strong> Training and mentorship focus on sales skills,
-          communication, and field execution. Scheme terms, eligibility, and payouts depend on
-          the respective enrolling institution and individual performance—no fixed salary or
-          guaranteed income is promised.
+          <strong>Transparency Note:</strong> Coaching focuses on sales skills and field execution.
+          Scheme rules, eligibility, and payouts follow the respective enrolling institution.
         </div>
       </section>
 
       <section id="contact">
         <h2>Direct Contact</h2>
         <div class="contact-box">
-          <div><strong>Name:</strong> Abhilash Sudevan (Abhilash S)</div>
+          <div><strong>Mentor:</strong> Abhilash Sudevan (Abhilash S)</div>
           <div>
             <strong>Instagram:</strong>
             <a
-              href="https://www.instagram.com/abhilashs_official/"
+              href="https://www.instagram.com/abhilashs_official?jplx=MTNzdzU4NDVtMmdyOA=="
               target="_blank"
               rel="noopener noreferrer"
-              >https://www.instagram.com/abhilashs_official/</a
+              >instagram.com/abhilashs_official</a
             >
           </div>
           <div>
@@ -384,7 +449,7 @@
     <footer>
       <span>© 2026 Abhilash Sudevan. All rights reserved.</span>
       <a
-        href="https://www.instagram.com/abhilashs_official/"
+        href="https://www.instagram.com/abhilashs_official?jplx=MTNzdzU4NDVtMmdyOA=="
         target="_blank"
         rel="noopener noreferrer"
         style="color: var(--gold); text-decoration: none;"
