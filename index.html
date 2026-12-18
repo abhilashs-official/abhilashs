@@ -159,36 +159,6 @@
       font-size: 0.94rem;
     }
 
-    .calc-box {
-      background: var(--dark);
-      color: #ffffff;
-      border-radius: 16px;
-      padding: 24px;
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 24px;
-      align-items: center;
-    }
-    .calc-box .sub { color: #cbd5e1; margin-bottom: 16px; }
-    .field { margin-bottom: 14px; }
-    .field label {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.9rem;
-      margin-bottom: 6px;
-      color: #e2e8f0;
-    }
-    input[type="range"] { width: 100%; accent-color: #f59e0b; }
-    .result-card {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 12px;
-      padding: 20px;
-    }
-    .result-label { font-size: 0.8rem; color: #cbd5e1; }
-    .result-value { font-size: 2rem; font-weight: 800; color: #fbbf24; line-height: 1.2; }
-    .result-meta { margin-top: 10px; font-size: 0.9rem; color: #e2e8f0; }
-
     .contact-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -220,7 +190,7 @@
     }
 
     @media (max-width: 780px) {
-      .grid, .calc-box, .contact-grid { grid-template-columns: 1fr; }
+      .grid, .contact-grid { grid-template-columns: 1fr; }
       .nav-links { gap: 12px; font-size: 0.85rem; }
       .hero { padding: 40px 0 32px; }
     }
@@ -232,7 +202,6 @@
       <a class="brand" href="#top">Abhilash S<span>.</span></a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#services">Services</a>
-        <a href="#calculator">Estimator</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -248,7 +217,7 @@
         </p>
         <div class="actions">
           <a class="btn btn-primary" href="#contact">Book a Session</a>
-          <a class="btn btn-secondary" href="#calculator">Collection Estimator</a>
+          <a class="btn btn-secondary" href="#services">Explore Services</a>
         </div>
       </div>
     </section>
@@ -270,30 +239,6 @@
             <h3>BDO Field Coaching</h3>
             <p>Territory planning, daily signup targets, team reviews, and renewal retention habits.</p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="calculator">
-      <div class="container">
-        <div class="calc-box">
-          <div>
-            <h2>Monthly Collection Estimator</h2>
-            <p class="sub">Illustrative estimate assuming 12 active enrollments per team member/month.</p>
-            <div class="field">
-              <label for="team"><span>Team Size</span><strong id="teamVal">10</strong></label>
-              <input id="team" type="range" min="1" max="100" value="10" />
-            </div>
-            <div class="field">
-              <label for="plan"><span>Avg. Monthly Plan (₹)</span><strong id="planVal">₹5,000</strong></label>
-              <input id="plan" type="range" min="1000" max="25000" step="500" value="5000" />
-            </div>
-          </div>
-          <div class="result-card">
-            <div class="result-label">Estimated Monthly Inflow</div>
-            <div class="result-value" id="monthlyOut">₹6,00,000</div>
-            <div class="result-meta" id="metaOut">120 enrollments • ₹72,00,000 (12-mo)</div>
-          </div>
         </div>
       </div>
     </section>
@@ -333,35 +278,5 @@
       © 2026 Abhilash S • Gold Saving Plan Specialist &amp; Sales Trainer, India
     </div>
   </footer>
-
-  <script>
-    const teamInput = document.getElementById('team');
-    const planInput = document.getElementById('plan');
-    const teamVal = document.getElementById('teamVal');
-    const planVal = document.getElementById('planVal');
-    const monthlyOut = document.getElementById('monthlyOut');
-    const metaOut = document.getElementById('metaOut');
-
-    function formatINR(num) {
-      return '₹' + Math.round(num).toLocaleString('en-IN');
-    }
-
-    function updateEstimator() {
-      const team = Number(teamInput.value);
-      const plan = Number(planInput.value);
-      const enrollments = team * 12;
-      const monthly = enrollments * plan;
-      const annual = monthly * 12;
-
-      teamVal.textContent = team;
-      planVal.textContent = formatINR(plan);
-      monthlyOut.textContent = formatINR(monthly);
-      metaOut.textContent = `${enrollments.toLocaleString('en-IN')} enrollments • ${formatINR(annual)} (12-mo)`;
-    }
-
-    teamInput.addEventListener('input', updateEstimator);
-    planInput.addEventListener('input', updateEstimator);
-    updateEstimator();
-  </script>
 </body>
 </html>
