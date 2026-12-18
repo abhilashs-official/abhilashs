@@ -4,100 +4,364 @@
   <meta name="google-site-verification" content="4EmZmGnsrhvezRaYeW3gOR1ZgcjMRgL4x81Fpvotzo0" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhilash S — Gold Saving Plan Specialist & Sales Trainer</title>
-  <meta name="description" content="Abhilash S from India helps promote Gold Saving Plans and trains Sales Executives and BDOs." />
-  <!-- Paste your Google Search Console verification meta tag here if needed -->
+  <title>Abhilash S — Gold Saving Plan Specialist &amp; Sales Trainer</title>
+  <meta name="description" content="Abhilash S (India) — Gold Saving Plan marketing, Sales Executive training, and BDO coaching for jewellers and growth teams." />
   <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --gold: #b45309;
+      --gold-soft: #fef3c7;
+      --dark: #0f172a;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #0f1115;
-      color: #f3f4f6;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
       line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
-    .wrap {
-      max-width: 780px;
+
+    .container {
+      width: 100%;
+      max-width: 960px;
       margin: 0 auto;
-      padding: 48px 20px;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.125rem;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+    .brand span { color: var(--gold); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .hero {
+      padding: 56px 0 44px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
     }
     .badge {
       display: inline-block;
-      padding: 4px 12px;
+      padding: 5px 12px;
       border-radius: 999px;
-      background: rgba(217, 160, 54, 0.16);
-      color: #f2c96b;
-      font-size: 13px;
-      font-weight: 600;
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 700;
     }
     h1 {
-      margin: 14px 0 10px;
-      font-size: 36px;
-      line-height: 1.15;
-      color: #ffffff;
+      margin: 14px 0 12px;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
     }
-    p {
-      color: #cbd5e1;
-      margin: 0 0 16px;
-    }
-    .card {
-      background: #171b22;
-      border: 1px solid #28303d;
-      border-radius: 14px;
-      padding: 20px;
-      margin-top: 20px;
-    }
-    h2 {
-      margin: 0 0 8px;
-      font-size: 20px;
-      color: #f2c96b;
-    }
-    ul {
+    .lead {
       margin: 0;
-      padding-left: 20px;
-      color: #e2e8f0;
+      max-width: 640px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
     }
     .btn {
-      display: inline-block;
-      margin-top: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       padding: 12px 20px;
       border-radius: 10px;
-      background: #d9a036;
-      color: #0f1115;
-      font-weight: 700;
+      font-weight: 600;
+      font-size: 0.95rem;
       text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
     }
+    .btn-primary {
+      background: var(--dark);
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+
+    section { padding: 48px 0; }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .calc-box {
+      background: var(--dark);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .calc-box .sub { color: #cbd5e1; margin-bottom: 16px; }
+    .field { margin-bottom: 14px; }
+    .field label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: #e2e8f0;
+    }
+    input[type="range"] { width: 100%; accent-color: #f59e0b; }
+    .result-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .result-label { font-size: 0.8rem; color: #cbd5e1; }
+    .result-value { font-size: 2rem; font-weight: 800; color: #fbbf24; line-height: 1.2; }
+    .result-meta { margin-top: 10px; font-size: 0.9rem; color: #e2e8f0; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .contact-links { display: grid; gap: 10px; }
+    .contact-link {
+      display: block;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-link small {
+      display: block;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
     footer {
-      margin-top: 40px;
-      font-size: 13px;
-      color: #94a3b8;
+      border-top: 1px solid var(--line);
+      background: var(--surface);
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 780px) {
+      .grid, .calc-box, .contact-grid { grid-template-columns: 1fr; }
+      .nav-links { gap: 12px; font-size: 0.85rem; }
+      .hero { padding: 40px 0 32px; }
     }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <span class="badge">India • Gold Saving Plan Marketing</span>
-    <h1>Abhilash S</h1>
-    <p>
-      Marketing specialist focused on promoting and selling recurring Gold Saving Plans, and training Sales Executives and Business Development Officers (BDOs).
-    </p>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">Abhilash S<span>.</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#calculator">Estimator</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="card">
-      <h2>Core Focus</h2>
-      <ul>
-        <li>Gold Saving Plan promotion and customer enrollment pitches</li>
-        <li>Sales Executive training for walk-ins, calls, and objection handling</li>
-        <li>BDO field coaching, territory targets, and renewal follow-ups</li>
-      </ul>
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <span class="badge">India • Gold Saving Plans &amp; Sales Coaching</span>
+        <h1>Gold Saving Plan Marketing &amp; Sales Training</h1>
+        <p class="lead">
+          I’m Abhilash S—helping jewellers and field teams promote recurring Gold Saving Plans and training Sales Executives and BDOs to convert leads consistently.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">Book a Session</a>
+          <a class="btn btn-secondary" href="#calculator">Collection Estimator</a>
+        </div>
+      </div>
     </section>
 
-    <section class="card">
-      <h2>Contact</h2>
-      <p>Replace the sample details below before sharing publicly.</p>
-      <p>Phone / WhatsApp: +91 98XXX XXXXX<br />Email: hello@abhilashs.in</p>
-      <a class="btn" href="mailto:hello@abhilashs.in">Send Inquiry</a>
+    <section id="services">
+      <div class="container">
+        <h2>Core Services</h2>
+        <p class="sub">Practical, repeatable systems built for showroom and field teams.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Gold Saving Plan Promotion</h3>
+            <p>Clear scheme positioning, customer-friendly enrollment pitches, and local campaign ideas.</p>
+          </article>
+          <article class="card">
+            <h3>Sales Executive Training</h3>
+            <p>Walk-in framing, objection handling on gold rates, and structured WhatsApp/call follow-ups.</p>
+          </article>
+          <article class="card">
+            <h3>BDO Field Coaching</h3>
+            <p>Territory planning, daily signup targets, team reviews, and renewal retention habits.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <footer>© 2026 Abhilash S</footer>
+    <section id="calculator">
+      <div class="container">
+        <div class="calc-box">
+          <div>
+            <h2>Monthly Collection Estimator</h2>
+            <p class="sub">Illustrative estimate assuming 12 active enrollments per team member/month.</p>
+            <div class="field">
+              <label for="team"><span>Team Size</span><strong id="teamVal">10</strong></label>
+              <input id="team" type="range" min="1" max="100" value="10" />
+            </div>
+            <div class="field">
+              <label for="plan"><span>Avg. Monthly Plan (₹)</span><strong id="planVal">₹5,000</strong></label>
+              <input id="plan" type="range" min="1000" max="25000" step="500" value="5000" />
+            </div>
+          </div>
+          <div class="result-card">
+            <div class="result-label">Estimated Monthly Inflow</div>
+            <div class="result-value" id="monthlyOut">₹6,00,000</div>
+            <div class="result-meta" id="metaOut">120 enrollments • ₹72,00,000 (12-mo)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Work With Abhilash S</h2>
+        <p class="sub">Reach out directly for showroom workshops, BDO training, or Gold Saving Plan campaigns.</p>
+        <div class="contact-grid">
+          <div class="contact-links">
+            <a class="contact-link" href="https://wa.me/917994947681" target="_blank" rel="noopener noreferrer">
+              WhatsApp Inquiry
+              <small>+91 79949 47681</small>
+            </a>
+            <a class="contact-link" href="tel:+917994947681">
+              Direct Call
+              <small>+91 79949 47681</small>
+            </a>
+            <a class="contact-link" href="mailto:abhilashsudevan.office@gmail.com">
+              Email
+              <small>abhilashsudevan.office@gmail.com</small>
+            </a>
+          </div>
+          <div class="card">
+            <h3>Training Formats</h3>
+            <p>
+              On-site showroom workshops, BDO field briefings, and online refresher sessions tailored to your scheme terms and city.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Abhilash S • Gold Saving Plan Specialist &amp; Sales Trainer, India
+    </div>
+  </footer>
+
+  <script>
+    const teamInput = document.getElementById('team');
+    const planInput = document.getElementById('plan');
+    const teamVal = document.getElementById('teamVal');
+    const planVal = document.getElementById('planVal');
+    const monthlyOut = document.getElementById('monthlyOut');
+    const metaOut = document.getElementById('metaOut');
+
+    function formatINR(num) {
+      return '₹' + Math.round(num).toLocaleString('en-IN');
+    }
+
+    function updateEstimator() {
+      const team = Number(teamInput.value);
+      const plan = Number(planInput.value);
+      const enrollments = team * 12;
+      const monthly = enrollments * plan;
+      const annual = monthly * 12;
+
+      teamVal.textContent = team;
+      planVal.textContent = formatINR(plan);
+      monthlyOut.textContent = formatINR(monthly);
+      metaOut.textContent = `${enrollments.toLocaleString('en-IN')} enrollments • ${formatINR(annual)} (12-mo)`;
+    }
+
+    teamInput.addEventListener('input', updateEstimator);
+    planInput.addEventListener('input', updateEstimator);
+    updateEstimator();
+  </script>
 </body>
 </html>
