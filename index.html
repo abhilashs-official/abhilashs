@@ -3,14 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhilash Sudevan | Gold Saving Plan Sales Trainer &amp; Field Mentor</title>
+  <title>Abhilash Sudevan | Gold Saving Plan Sales Mentorship</title>
   <meta
     name="description"
-    content="Join Abhilash Sudevan for practical Gold Saving Plan sales training, pitch scripts, BDO coaching, and daily field support for performance-based income across Kerala and India."
-  />
-  <meta
-    name="keywords"
-    content="Abhilash Sudevan, Abhilash S, Gold Saving Plan Sales Trainer, BDO Coaching Kerala, Sales Executive Training, Field Sales Support"
+    content="Practical Gold Saving Plan sales training, pitch scripts, and field support for Sales Executives, BDOs, and partners mentored by Abhilash Sudevan."
   />
   <meta name="robots" content="index, follow" />
   <link
@@ -18,19 +14,17 @@
     href="https://abhilashsudevanoffice-stack.github.io/abhilashs/"
   />
 
-  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Abhilash Sudevan | Gold Saving Plan Sales Trainer" />
+  <meta property="og:title" content="Abhilash Sudevan | Gold Saving Plan Sales Mentorship" />
   <meta
     property="og:description"
-    content="Practical training, scripts, and field support for Sales Executives, BDOs, and Gold Saving Plan partners."
+    content="Training, scripts, and daily field support for building performance-based income with Gold Saving Plans."
   />
   <meta
     property="og:url"
     content="https://abhilashsudevanoffice-stack.github.io/abhilashs/"
   />
 
-  <!-- Structured Data (Person Schema) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -54,14 +48,13 @@
 
   <style>
     :root {
-      --bg: #0f172a;
-      --surface: #162033;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #cbd5e1;
-      --gold: #d4af37;
-      --gold-soft: rgba(212, 175, 55, 0.14);
-      --border: rgba(248, 250, 252, 0.12);
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --ink: #16181d;
+      --muted: #525866;
+      --line: #e5e7eb;
+      --accent: #8a6414;
+      --accent-soft: #f6f1e4;
     }
 
     * {
@@ -75,89 +68,97 @@
     }
 
     body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       background: var(--bg);
-      color: var(--text);
+      color: var(--ink);
       line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
     }
 
-    .container {
-      width: 100%;
-      max-width: 960px;
+    .wrap {
+      max-width: 920px;
       margin: 0 auto;
-      padding: 20px 18px 64px;
+      padding: 0 20px;
     }
 
     header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(248, 247, 244, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--border);
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
     }
 
     .brand {
       font-weight: 700;
-      letter-spacing: 0.4px;
-      color: var(--gold);
-      font-size: 1rem;
+      font-size: 0.98rem;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: 0.02em;
     }
 
-    nav {
+    .nav-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      font-size: 0.92rem;
+      gap: 18px;
+      font-size: 0.9rem;
     }
 
-    nav a {
+    .nav-links a {
       color: var(--muted);
       text-decoration: none;
-      padding: 6px 2px;
     }
 
-    nav a:hover {
-      color: var(--gold);
+    .nav-links a:hover {
+      color: var(--ink);
     }
 
     .hero {
-      padding: 40px 0 28px;
+      padding: 64px 0 44px;
+      border-bottom: 1px solid var(--line);
     }
 
-    .badge {
+    .eyebrow {
       display: inline-block;
-      background: var(--gold-soft);
-      color: var(--gold);
-      border: 1px solid rgba(212, 175, 55, 0.35);
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
       padding: 6px 12px;
       border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     h1 {
-      font-size: clamp(1.85rem, 5vw, 2.9rem);
-      line-height: 1.18;
-      margin-bottom: 14px;
+      font-size: clamp(2rem, 4.8vw, 3.1rem);
+      line-height: 1.14;
+      letter-spacing: -0.02em;
       font-weight: 700;
+      max-width: 18ch;
+      margin-bottom: 18px;
     }
 
     .lead {
+      font-size: 1.06rem;
       color: var(--muted);
-      font-size: 1.04rem;
-      max-width: 740px;
-      margin-bottom: 24px;
+      max-width: 60ch;
+      margin-bottom: 28px;
     }
 
-    .cta-row {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
       gap: 12px;
-      max-width: 680px;
     }
 
     .btn {
@@ -165,145 +166,176 @@
       align-items: center;
       justify-content: center;
       min-height: 46px;
-      padding: 12px 18px;
-      border-radius: 10px;
+      padding: 0 22px;
+      border-radius: 8px;
+      font-size: 0.94rem;
       font-weight: 600;
-      font-size: 0.95rem;
       text-decoration: none;
-      border: 1px solid transparent;
-      text-align: center;
+      border: 1px solid var(--ink);
     }
 
-    .btn-primary {
-      background: var(--gold);
-      color: #0f172a;
+    .btn-dark {
+      background: var(--ink);
+      color: #ffffff;
     }
 
-    .btn-secondary {
+    .btn-light {
       background: var(--surface);
-      color: var(--text);
-      border-color: var(--border);
+      color: var(--ink);
+      border-color: var(--line);
     }
 
-    .btn-secondary:hover {
-      border-color: var(--gold);
+    .btn-light:hover {
+      border-color: var(--ink);
     }
 
     section {
-      margin-top: 38px;
+      padding: 52px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-head {
+      margin-bottom: 24px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 6px;
     }
 
     h2 {
-      font-size: 1.35rem;
-      margin-bottom: 14px;
+      font-size: 1.45rem;
+      letter-spacing: -0.015em;
     }
 
-    .grid {
+    .grid-3 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 16px;
     }
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 22px;
     }
 
-    .card h3 {
+    .panel .tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .panel h3 {
       font-size: 1.05rem;
-      color: var(--gold);
       margin-bottom: 8px;
     }
 
-    .card p {
+    .panel p {
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: 0.93rem;
     }
 
-    .steps {
+    .faq {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 14px;
-    }
-
-    .step-num {
-      display: inline-block;
-      color: var(--gold);
-      font-weight: 700;
-      font-size: 0.85rem;
-      margin-bottom: 6px;
-    }
-
-    .faq-list {
-      display: grid;
-      gap: 12px;
+      gap: 10px;
     }
 
     details {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
       padding: 16px 18px;
     }
 
     summary {
-      cursor: pointer;
       font-weight: 600;
-      color: var(--text);
+      cursor: pointer;
+      list-style: none;
     }
 
     details p {
       margin-top: 10px;
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: 0.93rem;
     }
 
-    .notice {
+    .contact-card {
       background: var(--surface);
-      border-left: 4px solid var(--gold);
-      border-radius: 10px;
-      padding: 16px 18px;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .contact-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px;
       display: grid;
-      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
     }
 
-    .contact-box a {
-      color: var(--gold);
+    .contact-item span {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-item a,
+    .contact-item strong {
+      color: var(--ink);
       text-decoration: none;
+      font-size: 0.95rem;
       word-break: break-word;
     }
 
-    footer {
-      margin-top: 44px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
+    .note {
+      margin-top: 16px;
+      font-size: 0.86rem;
       color: var(--muted);
-      font-size: 0.88rem;
+    }
+
+    footer {
+      padding: 28px 0 44px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    @media (max-width: 640px) {
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 12px 0;
+      }
+
+      .hero {
+        padding: 44px 0 36px;
+      }
+
+      .actions .btn {
+        width: 100%;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">ABHILASH SUDEVAN</div>
-      <nav aria-label="Primary">
-        <a href="#benefits">Benefits</a>
-        <a href="#how-it-works">How It Works</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">Abhilash Sudevan</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#training">Training</a>
+        <a href="#process">Process</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
         <a
@@ -313,149 +345,173 @@
           >Instagram</a
         >
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main>
-      <section class="hero">
-        <span class="badge">Gold Saving Plan Sales Training &amp; Mentorship</span>
-        <h1>Build Performance-Based Income by Promoting Gold Saving Plans</h1>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">Gold Saving Plan Mentorship</span>
+        <h1>Structured training for earning through Gold Saving Plans.</h1>
         <p class="lead">
-          I am <strong>Abhilash Sudevan</strong> (Abhilash S). I mentor Sales Executives, BDOs, and
-          aspiring field partners with practical scripts, objection handling, and daily support so
-          you can grow with confidence.
+          I am <strong>Abhilash Sudevan</strong> (Abhilash S). I coach Sales Executives, BDOs, and
+          field partners with practical scripts, transparent objection handling, and daily support
+          across Kerala and India.
         </p>
-        <div class="cta-row">
+        <div class="actions">
           <a
-            class="btn btn-primary"
-            href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%20want%20to%20know%20about%20Gold%20Saving%20Plan%20training%20and%20support."
+            class="btn btn-dark"
+            href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%20would%20like%20to%20join%20the%20Gold%20Saving%20Plan%20training%20discussion."
             target="_blank"
             rel="noopener noreferrer"
-            >Start on WhatsApp</a
+            >Message on WhatsApp</a
           >
           <a
-            class="btn btn-secondary"
+            class="btn btn-light"
             href="https://www.instagram.com/abhilashs_official?jplx=MTNzdzU4NDVtMmdyOA=="
             target="_blank"
             rel="noopener noreferrer"
-            >Visit Instagram (@abhilashs_official)</a
+            >Instagram (@abhilashs_official)</a
           >
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="benefits">
-        <h2>Why People Connect With This Mentorship</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Ready-to-Use Pitch Scripts</h3>
+    <section id="training">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What the mentorship covers</h2>
+          <p>Focused on real field execution—not theory or exaggerated claims.</p>
+        </div>
+        <div class="grid-3">
+          <article class="panel">
+            <span class="tag">01 / SCRIPTS</span>
+            <h3>Pitch &amp; Objection Handling</h3>
             <p>
-              Simple openings, WhatsApp follow-ups, and clear answers for recurring gold saving
-              plan questions.
+              Clear openings, gold-rate discussions, and compliant answers for recurring plan
+              queries.
             </p>
           </article>
-          <article class="card">
-            <h3>BDO &amp; Field Coaching</h3>
+          <article class="panel">
+            <span class="tag">02 / FIELD SYSTEM</span>
+            <h3>BDO &amp; Territory Routines</h3>
             <p>
-              Daily territory planning, walk-in framing, renewal tracking, and structured review
-              sessions.
+              Daily outreach targets, follow-up cadence, renewal reminders, and structured weekly
+              reviews.
             </p>
           </article>
-          <article class="card">
-            <h3>Beginner-Friendly Guidance</h3>
+          <article class="panel">
+            <span class="tag">03 / SUPPORT</span>
+            <h3>Direct Mentor Guidance</h3>
             <p>
-              Step-by-step mentorship for new partners as well as experienced executives aiming for
-              consistent conversions.
+              Practical troubleshooting on live calls, walk-ins, and onboarding for new associates.
             </p>
           </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="how-it-works">
-        <h2>How to Get Started</h2>
-        <div class="steps">
-          <article class="card">
-            <span class="step-num">STEP 01</span>
-            <h3>Reach Out</h3>
-            <p>Message on WhatsApp or check daily training clips on Instagram.</p>
+    <section id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>How to get started</h2>
+          <p>Three straightforward steps from first inquiry to field readiness.</p>
+        </div>
+        <div class="grid-3">
+          <article class="panel">
+            <span class="tag">STEP 1</span>
+            <h3>Connect &amp; Align</h3>
+            <p>Reach out on WhatsApp or Instagram to clarify your role, location, and goals.</p>
           </article>
-          <article class="card">
-            <span class="step-num">STEP 02</span>
-            <h3>Learn the Basics</h3>
-            <p>Understand transparent scheme communication, compliance, and objection handling.</p>
+          <article class="panel">
+            <span class="tag">STEP 2</span>
+            <h3>Learn Core Framing</h3>
+            <p>Review scheme communication basics, compliance boundaries, and follow-up templates.</p>
           </article>
-          <article class="card">
-            <span class="step-num">STEP 03</span>
-            <h3>Execute &amp; Review</h3>
-            <p>Apply field routines consistently and refine your pitch with mentor feedback.</p>
+          <article class="panel">
+            <span class="tag">STEP 3</span>
+            <h3>Execute &amp; Refine</h3>
+            <p>Apply daily routines in the field and adjust conversion habits with feedback.</p>
           </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="faq">
-        <h2>Frequently Asked Questions</h2>
-        <div class="faq-list">
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Common questions</h2>
+        </div>
+        <div class="faq">
           <details>
-            <summary>Do I need prior sales experience to start?</summary>
+            <summary>Is this for beginners or experienced BDOs?</summary>
             <p>
-              Prior experience helps, but structured scripts and daily field guidance make it
-              easier for motivated beginners to learn ethical customer conversations.
+              Both. Beginners get structured talking points and follow-up habits, while active BDOs
+              focus on consistency and objection handling.
             </p>
           </details>
           <details>
-            <summary>Is there a fixed salary or guaranteed income?</summary>
+            <summary>Are earnings fixed or guaranteed?</summary>
             <p>
-              No. Earnings and incentives are performance-based and depend on your effort,
-              compliance, and the enrolling institution's terms.
+              No. Outcomes are performance-based and depend on your effort, compliance, and the
+              enrolling institution’s terms.
             </p>
           </details>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section>
-        <div class="notice">
-          <strong>Transparency Note:</strong> Coaching focuses on sales skills and field execution.
-          Scheme rules, eligibility, and payouts follow the respective enrolling institution.
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Direct contact</h2>
+          <p>Reach out directly for mentorship and partnership inquiries.</p>
         </div>
-      </section>
-
-      <section id="contact">
-        <h2>Direct Contact</h2>
-        <div class="contact-box">
-          <div><strong>Mentor:</strong> Abhilash Sudevan (Abhilash S)</div>
-          <div>
-            <strong>Instagram:</strong>
-            <a
-              href="https://www.instagram.com/abhilashs_official?jplx=MTNzdzU4NDVtMmdyOA=="
-              target="_blank"
-              rel="noopener noreferrer"
-              >instagram.com/abhilashs_official</a
-            >
+        <div class="contact-card">
+          <div class="contact-item">
+            <span>Mentor</span>
+            <strong>Abhilash Sudevan</strong>
           </div>
-          <div>
-            <strong>WhatsApp:</strong>
+          <div class="contact-item">
+            <span>WhatsApp</span>
             <a href="https://wa.me/917994947681" target="_blank" rel="noopener noreferrer"
               >+91 79949 47681</a
             >
           </div>
-          <div>
-            <strong>Email:</strong>
+          <div class="contact-item">
+            <span>Email</span>
             <a href="mailto:abhilashsudevan.office@gmail.com"
               >abhilashsudevan.office@gmail.com</a
             >
           </div>
+          <div class="contact-item">
+            <span>Instagram</span>
+            <a
+              href="https://www.instagram.com/abhilashs_official?jplx=MTNzdzU4NDVtMmdyOA=="
+              target="_blank"
+              rel="noopener noreferrer"
+              >@abhilashs_official</a
+            >
+          </div>
         </div>
-      </section>
-    </main>
+        <p class="note">
+          Independent sales coaching and mentorship. Scheme eligibility, terms, and payouts follow
+          the respective enrolling institution.
+        </p>
+      </div>
+    </section>
+  </main>
 
-    <footer>
-      <span>© 2026 Abhilash Sudevan. All rights reserved.</span>
+  <footer>
+    <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;width:100%;">
+      <span>© 2026 Abhilash Sudevan (Abhilash S)</span>
       <a
         href="https://www.instagram.com/abhilashs_official?jplx=MTNzdzU4NDVtMmdyOA=="
         target="_blank"
         rel="noopener noreferrer"
-        style="color: var(--gold); text-decoration: none;"
-        >@abhilashs_official</a
+        >Instagram</a
       >
-    </footer>
-  </div>
+    </div>
+  </footer>
 </body>
 </html>
