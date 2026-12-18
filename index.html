@@ -1,855 +1,102 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhilash S — Gold Saving Plan Specialist &amp; Sales Trainer | India</title>
-
-  <!-- Modern Geometric Sans-Serif Fonts: Outfit + Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            obsidian: {
-              DEFAULT: '#0B1120',
-              soft: '#111827',
-              card: '#131C31',
-              border: '#1E293B',
-            },
-            gold: {
-              DEFAULT: '#D9A036',
-              dark: '#B8860B',
-              light: '#F2C96B',
-              soft: '#FEF8EC',
-              border: '#F3DFB0',
-            },
-            slatex: {
-              canvas: '#F8FAFC',
-              line: '#E2E8F0',
-              muted: '#64748B',
-            },
-          },
-          fontFamily: {
-            display: ['"Outfit"', 'system-ui', 'sans-serif'],
-            sans: ['"Inter"', 'system-ui', 'sans-serif'],
-          },
-        },
-      },
-    };
-  </script>
-
+  <title>Abhilash S — Gold Saving Plan Specialist & Sales Trainer</title>
+  <meta name="description" content="Abhilash S from India helps promote Gold Saving Plans and trains Sales Executives and BDOs." />
+  <!-- Paste your Google Search Console verification meta tag here if needed -->
   <style>
     body {
-      background-color: #FFFFFF;
-      color: #0B1120;
-      font-family: 'Inter', system-ui, sans-serif;
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f1115;
+      color: #f3f4f6;
+      line-height: 1.6;
     }
-
-    h1, h2, h3, h4, .font-display {
-      font-family: 'Outfit', system-ui, sans-serif;
-      letter-spacing: -0.025em;
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px;
     }
-
-    /* Subtle architectural grid for hero */
-    .hero-grid {
-      background-image:
-        linear-gradient(to right, rgba(226, 232, 240, 0.55) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(226, 232, 240, 0.55) 1px, transparent 1px);
-      background-size: 48px 48px;
-      mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 50%, transparent 100%);
-      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 50%, transparent 100%);
-    }
-
-    /* Modern range slider (dark calculator card) */
-    input[type="range"].gold-slider {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 100%;
-      height: 6px;
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
       border-radius: 999px;
-      background: #1E293B;
-      outline: none;
+      background: rgba(217, 160, 54, 0.16);
+      color: #f2c96b;
+      font-size: 13px;
+      font-weight: 600;
     }
-    input[type="range"].gold-slider::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: #D9A036;
-      border: 3px solid #0B1120;
-      box-shadow: 0 0 0 2px rgba(217, 160, 54, 0.45);
-      cursor: pointer;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    h1 {
+      margin: 14px 0 10px;
+      font-size: 36px;
+      line-height: 1.15;
+      color: #ffffff;
     }
-    input[type="range"].gold-slider::-webkit-slider-thumb:hover {
-      transform: scale(1.12);
-      box-shadow: 0 0 0 4px rgba(217, 160, 54, 0.35);
+    p {
+      color: #cbd5e1;
+      margin: 0 0 16px;
     }
-    input[type="range"].gold-slider::-moz-range-thumb {
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: #D9A036;
-      border: 3px solid #0B1120;
-      box-shadow: 0 0 0 2px rgba(217, 160, 54, 0.45);
-      cursor: pointer;
+    .card {
+      background: #171b22;
+      border: 1px solid #28303d;
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 20px;
     }
-
-    /* Scroll reveal */
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    h2 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      color: #f2c96b;
     }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: #e2e8f0;
     }
-
-    /* Subtle bar animation */
-    @keyframes barGrow {
-      from { transform: scaleY(0.15); }
-      to { transform: scaleY(1); }
+    .btn {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background: #d9a036;
+      color: #0f1115;
+      font-weight: 700;
+      text-decoration: none;
     }
-    .kpi-bar {
-      transform-origin: bottom;
-      animation: barGrow 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    footer {
+      margin-top: 40px;
+      font-size: 13px;
+      color: #94a3b8;
     }
   </style>
 </head>
-<body class="antialiased selection:bg-obsidian selection:text-gold-light">
+<body>
+  <main class="wrap">
+    <span class="badge">India • Gold Saving Plan Marketing</span>
+    <h1>Abhilash S</h1>
+    <p>
+      Marketing specialist focused on promoting and selling recurring Gold Saving Plans, and training Sales Executives and Business Development Officers (BDOs).
+    </p>
 
-  <!-- ============================================================
-       1. GLASSMORPHIC STICKY NAVBAR
-       ============================================================ -->
-  <header class="sticky top-0 z-40 w-full bg-white/80 backdrop-blur-xl border-b border-slatex-line/80">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-[72px] flex items-center justify-between gap-4">
-      <!-- Brand Wordmark -->
-      <a href="#top" class="flex items-center gap-2.5 group shrink-0">
-        <span class="w-9 h-9 rounded-xl bg-obsidian text-gold font-display font-bold text-sm flex items-center justify-center shadow-sm">
-          AS
-        </span>
-        <div class="leading-none">
-          <span class="font-display font-bold text-lg text-obsidian tracking-tight block">
-            Abhilash S<span class="text-gold">.</span>
-          </span>
-          <span class="text-[10px] font-semibold uppercase tracking-[0.14em] text-slatex-muted hidden sm:block mt-0.5">
-            Gold Saving Plans
-          </span>
-        </div>
-      </a>
-
-      <!-- Desktop Nav -->
-      <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-slate-600">
-        <a href="#services" class="hover:text-obsidian transition-colors">What I Do</a>
-        <a href="#blueprint" class="hover:text-obsidian transition-colors">Training Blueprint</a>
-        <a href="#calculator" class="hover:text-obsidian transition-colors">Calculator</a>
-        <a href="#why" class="hover:text-obsidian transition-colors">Approach</a>
-        <a href="#contact" class="hover:text-obsidian transition-colors">Contact</a>
-      </nav>
-
-      <!-- Actions -->
-      <div class="flex items-center gap-3">
-        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-obsidian text-white text-xs font-semibold hover:bg-slate-800 transition-colors shadow-sm">
-          Book a Training Session
-          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-          </svg>
-        </a>
-
-        <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" class="lg:hidden p-2 rounded-xl border border-slatex-line bg-white text-obsidian hover:bg-slate-50 transition-colors">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 17h16" />
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Menu -->
-    <div id="mobile-menu" class="hidden lg:hidden border-t border-slatex-line bg-white/95 backdrop-blur-xl px-5 py-4 space-y-1">
-      <a href="#services" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-obsidian hover:bg-slate-100">What I Do</a>
-      <a href="#blueprint" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-obsidian hover:bg-slate-100">Training Blueprint</a>
-      <a href="#calculator" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-obsidian hover:bg-slate-100">Enrollment Calculator</a>
-      <a href="#why" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-obsidian hover:bg-slate-100">Why Work With Me</a>
-      <a href="#contact" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-obsidian hover:bg-slate-100">Contact</a>
-      <a href="#contact" class="block mt-2 text-center px-5 py-3 rounded-full bg-obsidian text-white text-sm font-semibold">
-        Book a Training Session
-      </a>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- ============================================================
-         2. ULTRA-MODERN HERO SECTION
-         ============================================================ -->
-    <section class="relative overflow-hidden border-b border-slatex-line bg-white">
-      <div class="absolute inset-0 hero-grid pointer-events-none"></div>
-      <div class="absolute -top-24 right-0 w-[420px] h-[420px] rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
-
-      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24 lg:py-28">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
-          <!-- Left Content -->
-          <div class="lg:col-span-7">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-soft border border-gold-border text-[12px] font-semibold text-gold-dark mb-6">
-              <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
-              Gold Saving Plan Specialist • India
-            </div>
-
-            <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[64px] leading-[1.04] text-obsidian">
-              Turn Gold Saving Plans into <span class="text-transparent bg-clip-text bg-gradient-to-r from-obsidian via-slate-700 to-gold-dark">Predictable Revenue.</span>
-            </h1>
-
-            <p class="mt-6 text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
-              I help jewellers, financial brands, and field teams promote high-converting Gold Saving Plans — and train <strong class="text-obsidian font-semibold">Sales Executives &amp; BDOs</strong> to close more enrollments every single month.
-            </p>
-
-            <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
-              <a href="#contact" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-obsidian text-white text-sm font-semibold hover:bg-slate-800 transition-colors shadow-sm">
-                Book a Training Session
-                <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
-                </svg>
-              </a>
-              <a href="#calculator" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border border-slatex-line bg-white text-obsidian text-sm font-semibold hover:border-slate-300 hover:bg-slate-50 transition-colors">
-                Try Enrollment Calculator
-              </a>
-            </div>
-
-            <!-- Clean Metadata Strip -->
-            <div class="mt-10 pt-6 border-t border-slatex-line flex flex-wrap items-center gap-x-8 gap-y-3 text-xs font-medium text-slate-500">
-              <span class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                Showroom &amp; Field Teams
-              </span>
-              <span class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
-                Sales Executive &amp; BDO Coaching
-              </span>
-              <span class="flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-obsidian"></span>
-                Pan-India Programs
-              </span>
-            </div>
-          </div>
-
-          <!-- Right Visual: Bento Live KPI Dashboard Card -->
-          <div class="lg:col-span-5">
-            <div class="relative rounded-3xl bg-slatex-canvas border border-slatex-line p-5 sm:p-6 shadow-[0_24px_60px_-24px_rgba(11,17,32,0.12)]">
-              <!-- Floating Badge -->
-              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slatex-line shadow-sm text-[11px] font-semibold text-obsidian mb-4">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                Monthly Enrollment Momentum
-              </div>
-
-              <!-- Bento Grid inside Card -->
-              <div class="grid grid-cols-2 gap-3.5">
-                <!-- Primary Metric -->
-                <div class="col-span-2 rounded-2xl bg-obsidian text-white p-5 border border-obsidian-border">
-                  <div class="flex items-center justify-between">
-                    <p class="text-xs font-medium text-slate-400">Target Conversion</p>
-                    <span class="px-2 py-0.5 rounded-full bg-gold/15 text-gold-light text-[10px] font-semibold">+34% lift</span>
-                  </div>
-                  <div class="mt-2 flex items-end justify-between gap-4">
-                    <div>
-                      <p class="font-display font-bold text-3xl sm:text-4xl text-white tabular-nums">18.4%</p>
-                      <p class="text-[11px] text-slate-400 mt-0.5">Lead-to-enrollment average</p>
-                    </div>
-                    <!-- Mini Animated Bar Chart -->
-                    <div class="flex items-end gap-1.5 h-12 pb-0.5" aria-hidden="true">
-                      <span class="kpi-bar w-2.5 h-5 rounded-t bg-slate-600" style="animation-delay:0.05s"></span>
-                      <span class="kpi-bar w-2.5 h-7 rounded-t bg-slate-500" style="animation-delay:0.12s"></span>
-                      <span class="kpi-bar w-2.5 h-8 rounded-t bg-slate-400" style="animation-delay:0.19s"></span>
-                      <span class="kpi-bar w-2.5 h-10 rounded-t bg-gold/80" style="animation-delay:0.26s"></span>
-                      <span class="kpi-bar w-2.5 h-12 rounded-t bg-gold" style="animation-delay:0.33s"></span>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Active Savers -->
-                <div class="rounded-2xl bg-white border border-slatex-line p-4">
-                  <p class="text-[11px] font-medium text-slate-500">Active Savers</p>
-                  <p class="font-display font-bold text-2xl text-obsidian mt-1 tabular-nums">3,420+</p>
-                  <p class="text-[11px] font-medium text-emerald-600 mt-1">89% retention</p>
-                </div>
-
-                <!-- Team Readiness -->
-                <div class="rounded-2xl bg-white border border-slatex-line p-4">
-                  <p class="text-[11px] font-medium text-slate-500">Team Readiness</p>
-                  <p class="font-display font-bold text-2xl text-obsidian mt-1 tabular-nums">94/100</p>
-                  <div class="w-full h-1.5 rounded-full bg-slate-100 mt-2 overflow-hidden">
-                    <div class="h-full w-[94%] rounded-full bg-gold"></div>
-                  </div>
-                </div>
-
-                <!-- Bottom Strip -->
-                <div class="col-span-2 rounded-2xl bg-white border border-slatex-line px-4 py-3.5 flex items-center justify-between gap-3">
-                  <div class="flex items-center gap-3">
-                    <div class="w-9 h-9 rounded-xl bg-gold-soft border border-gold-border text-gold-dark flex items-center justify-center shrink-0">
-                      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-                      </svg>
-                    </div>
-                    <div>
-                      <p class="text-xs font-semibold text-obsidian">Sample Branch Projection</p>
-                      <p class="text-[11px] text-slate-500">10 BDOs • ₹5,000 avg. monthly plan</p>
-                    </div>
-                  </div>
-                  <a href="#calculator" class="text-xs font-semibold text-gold-dark hover:text-obsidian transition-colors shrink-0">
-                    Simulate →
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+    <section class="card">
+      <h2>Core Focus</h2>
+      <ul>
+        <li>Gold Saving Plan promotion and customer enrollment pitches</li>
+        <li>Sales Executive training for walk-ins, calls, and objection handling</li>
+        <li>BDO field coaching, territory targets, and renewal follow-ups</li>
+      </ul>
     </section>
 
-    <!-- ============================================================
-         3. BENTO GRID "WHAT I DO" SECTION
-         ============================================================ -->
-    <section id="services" class="py-20 sm:py-28 bg-slatex-canvas border-b border-slatex-line">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8">
-        <div class="max-w-2xl mb-14 reveal">
-          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark mb-3">What I Do</p>
-          <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[44px] leading-[1.08] text-obsidian">
-            Built for teams that want consistent monthly enrollments.
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
-          <!-- Card 1 -->
-          <div class="group rounded-3xl bg-white border border-slatex-line p-7 sm:p-8 hover:border-gold/60 hover:shadow-[0_20px_50px_-28px_rgba(11,17,32,0.16)] transition-all flex flex-col justify-between">
-            <div>
-              <div class="w-12 h-12 rounded-2xl bg-gold-soft border border-gold-border text-gold-dark flex items-center justify-center mb-6">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              </div>
-              <h3 class="font-display font-bold text-xl text-obsidian">Gold Saving Plan Promotion</h3>
-              <p class="mt-3 text-sm text-slate-600 leading-relaxed">
-                Designing clear customer-facing pitches, monthly plan structures, and showroom or digital campaigns that build instant trust and drive sign-ups.
-              </p>
-            </div>
-            <div class="mt-6 pt-5 border-t border-slatex-line flex items-center justify-between text-xs font-semibold text-slate-500 group-hover:text-obsidian transition-colors">
-              <span>Showroom &amp; Digital Ready</span>
-              <span class="text-gold-dark">01</span>
-            </div>
-          </div>
-
-          <!-- Card 2 -->
-          <div class="group rounded-3xl bg-white border border-slatex-line p-7 sm:p-8 hover:border-gold/60 hover:shadow-[0_20px_50px_-28px_rgba(11,17,32,0.16)] transition-all flex flex-col justify-between">
-            <div>
-              <div class="w-12 h-12 rounded-2xl bg-slate-100 border border-slate-200 text-obsidian flex items-center justify-center mb-6">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
-                </svg>
-              </div>
-              <h3 class="font-display font-bold text-xl text-obsidian">Sales Executive Training</h3>
-              <p class="mt-3 text-sm text-slate-600 leading-relaxed">
-                Practical floor scripts, objection handling, follow-up rhythms, and closing techniques tailored for showroom and field sales executives.
-              </p>
-            </div>
-            <div class="mt-6 pt-5 border-t border-slatex-line flex items-center justify-between text-xs font-semibold text-slate-500 group-hover:text-obsidian transition-colors">
-              <span>Scripts &amp; Role-Play</span>
-              <span class="text-gold-dark">02</span>
-            </div>
-          </div>
-
-          <!-- Card 3 -->
-          <div class="group rounded-3xl bg-obsidian text-white border border-obsidian p-7 sm:p-8 shadow-lg flex flex-col justify-between">
-            <div>
-              <div class="w-12 h-12 rounded-2xl bg-gold/15 border border-gold/30 text-gold-light flex items-center justify-center mb-6">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-              </div>
-              <h3 class="font-display font-bold text-xl text-white">BDO Leadership &amp; Scaling</h3>
-              <p class="mt-3 text-sm text-slate-300 leading-relaxed">
-                Territory planning, daily target tracking, team coaching, and retention systems designed for Business Development Officers leading growth.
-              </p>
-            </div>
-            <div class="mt-6 pt-5 border-t border-obsidian-border flex items-center justify-between text-xs font-semibold text-slate-400">
-              <span>Systems &amp; Accountability</span>
-              <span class="text-gold-light">03</span>
-            </div>
-          </div>
-        </div>
-      </div>
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Replace the sample details below before sharing publicly.</p>
+      <p>Phone / WhatsApp: +91 98XXX XXXXX<br />Email: hello@abhilashs.in</p>
+      <a class="btn" href="mailto:hello@abhilashs.in">Send Inquiry</a>
     </section>
 
-    <!-- ============================================================
-         4. INTERACTIVE TRAINING BLUEPRINT (SEGMENTED TOGGLE)
-         ============================================================ -->
-    <section id="blueprint" class="py-20 sm:py-28 bg-white border-b border-slatex-line">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
-          <div class="max-w-2xl">
-            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark mb-3">Training Blueprint</p>
-            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[44px] leading-[1.08] text-obsidian">
-              Actionable modules built for real conversations.
-            </h2>
-          </div>
-
-          <!-- Segmented Toggle -->
-          <div class="inline-flex p-1 rounded-full bg-slate-100 border border-slatex-line self-start md:self-auto" role="tablist" aria-label="Role toggle">
-            <button type="button" data-role="exec" class="role-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-obsidian text-white shadow-sm transition-all">
-              Sales Executives
-            </button>
-            <button type="button" data-role="bdo" class="role-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-slate-600 hover:text-obsidian transition-all">
-              BDOs
-            </button>
-          </div>
-        </div>
-
-        <div id="blueprint-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5 reveal">
-          <!-- Populated dynamically via JS -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         5. DARK OBSIDIAN ENROLLMENT CALCULATOR
-         ============================================================ -->
-    <section id="calculator" class="py-20 sm:py-28 bg-slatex-canvas border-b border-slatex-line">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8">
-        <div class="rounded-[32px] bg-obsidian text-white border border-obsidian-border p-7 sm:p-10 lg:p-12 shadow-[0_32px_70px_-28px_rgba(11,17,32,0.45)] relative overflow-hidden reveal">
-          <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold/15 blur-3xl pointer-events-none"></div>
-
-          <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-            <!-- Left: Sliders -->
-            <div class="lg:col-span-7 space-y-7">
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-[0.16em] text-gold-light mb-2">Interactive Forecast</p>
-                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">
-                  Gold Saving Plan Enrollment Calculator
-                </h2>
-                <p class="mt-2 text-sm text-slate-400">
-                  Adjust your team size and monthly output to see the revenue impact of consistent plan execution.
-                </p>
-              </div>
-
-              <!-- Slider 1: Team Size -->
-              <div>
-                <div class="flex items-center justify-between mb-2.5">
-                  <label for="calc-team" class="text-sm font-medium text-slate-200">Team Size (Executives / BDOs)</label>
-                  <span id="val-team" class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 text-gold-light text-xs font-bold tabular-nums">12</span>
-                </div>
-                <input id="calc-team" type="range" min="1" max="50" value="12" class="gold-slider" />
-              </div>
-
-              <!-- Slider 2: Monthly Enrollments per Person -->
-              <div>
-                <div class="flex items-center justify-between mb-2.5">
-                  <label for="calc-enroll" class="text-sm font-medium text-slate-200">Monthly Enrollments per Person</label>
-                  <span id="val-enroll" class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 text-gold-light text-xs font-bold tabular-nums">10 plans</span>
-                </div>
-                <input id="calc-enroll" type="range" min="2" max="40" value="10" class="gold-slider" />
-              </div>
-
-              <!-- Slider 3: Average Monthly Plan Value -->
-              <div>
-                <div class="flex items-center justify-between mb-2.5">
-                  <label for="calc-value" class="text-sm font-medium text-slate-200">Average Monthly Plan Value (₹)</label>
-                  <span id="val-value" class="px-3 py-1 rounded-full bg-gold/15 border border-gold/30 text-gold-light text-xs font-bold tabular-nums">₹5,000</span>
-                </div>
-                <input id="calc-value" type="range" min="2000" max="25000" step="500" value="5000" class="gold-slider" />
-                <div class="flex justify-between text-[11px] text-slate-500 mt-1.5">
-                  <span>₹2,000</span><span>₹12,500</span><span>₹25,000</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Right: Outputs -->
-            <div class="lg:col-span-5 rounded-3xl bg-obsidian-card border border-obsidian-border p-7 space-y-5">
-              <div class="pb-5 border-b border-obsidian-border">
-                <p class="text-xs font-medium text-slate-400">Monthly New Enrollments</p>
-                <p id="out-enrollments" class="font-display font-bold text-4xl sm:text-5xl text-white mt-1 tabular-nums">120</p>
-              </div>
-
-              <div class="pb-5 border-b border-obsidian-border">
-                <p class="text-xs font-medium text-slate-400">Monthly Collection Value</p>
-                <p id="out-monthly" class="font-display font-bold text-3xl sm:text-4xl text-gold-light mt-1 tabular-nums">₹6.00 Lakhs</p>
-                <p id="out-monthly-exact" class="text-xs text-slate-500 mt-1 tabular-nums">₹6,00,000 / month</p>
-              </div>
-
-              <div>
-                <p class="text-xs font-medium text-slate-400">Projected 12-Month Fund Value</p>
-                <p id="out-annual" class="font-display font-bold text-3xl sm:text-4xl text-white mt-1 tabular-nums">₹72.00 Lakhs</p>
-                <p id="out-annual-exact" class="text-xs text-slate-500 mt-1 tabular-nums">₹72,00,000 annual fund inflow</p>
-              </div>
-
-              <a href="#contact" class="block w-full text-center py-3.5 rounded-full bg-gold text-obsidian text-sm font-bold hover:bg-gold-light transition-colors mt-2">
-                Train My Team for This Target
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         6. WHY TEAMS WORK WITH ABHILASH S
-         ============================================================ -->
-    <section id="why" class="py-20 sm:py-24 bg-white border-b border-slatex-line">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal">
-          <div class="border-t-2 border-obsidian pt-5">
-            <h3 class="font-display font-bold text-xl text-obsidian">Practical Over Theory</h3>
-            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
-              No generic slides or textbook jargon. Every session delivers word-for-word scripts, live role-plays, and follow-up checklists your team can use the very next morning.
-            </p>
-          </div>
-          <div class="border-t-2 border-gold pt-5">
-            <h3 class="font-display font-bold text-xl text-obsidian">Built for the Indian Market</h3>
-            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
-              Grounded in how Indian families actually decide on gold—addressing trust, rate timing, festival buying cycles, and family decision-making with clarity.
-            </p>
-          </div>
-          <div class="border-t-2 border-obsidian pt-5">
-            <h3 class="font-display font-bold text-xl text-obsidian">Measurable Monthly Growth</h3>
-            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
-              Focused on numbers that matter: daily calls completed, lead-to-enrollment conversion, on-time instalment retention, and maturity renewals.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         7. CLEAN CONTACT / BOOKING SECTION
-         ============================================================ -->
-    <section id="contact" class="py-20 sm:py-28 bg-slatex-canvas">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          <!-- Left Info -->
-          <div class="lg:col-span-5 reveal">
-            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark mb-3">Book a Session</p>
-            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[42px] leading-[1.08] text-obsidian">
-              Let’s grow your Gold Saving Plan enrollments.
-            </h2>
-            <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed">
-              Available for showroom workshops, BDO field coaching, and Gold Saving Plan promotion across India.
-            </p>
-
-            <!-- Direct Contact Placeholders -->
-            <div class="mt-8 space-y-3">
-              <a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-white border border-slatex-line hover:border-gold transition-colors">
-                <div>
-                  <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">WhatsApp</p>
-                  <p class="text-sm font-semibold text-obsidian mt-0.5">+91 98XXX XXXXX <span class="text-xs font-normal text-slate-400">(Replace)</span></p>
-                </div>
-                <span class="w-9 h-9 rounded-full bg-gold-soft text-gold-dark flex items-center justify-center">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </span>
-              </a>
-
-              <a href="tel:+919800000000" class="flex items-center justify-between p-4 rounded-2xl bg-white border border-slatex-line hover:border-gold transition-colors">
-                <div>
-                  <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Phone Call</p>
-                  <p class="text-sm font-semibold text-obsidian mt-0.5">+91 98XXX XXXXX <span class="text-xs font-normal text-slate-400">(Replace)</span></p>
-                </div>
-                <span class="w-9 h-9 rounded-full bg-slate-100 text-obsidian flex items-center justify-center">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </span>
-              </a>
-
-              <a href="mailto:hello@abhilashs.in" class="flex items-center justify-between p-4 rounded-2xl bg-white border border-slatex-line hover:border-gold transition-colors">
-                <div>
-                  <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Email</p>
-                  <p class="text-sm font-semibold text-obsidian mt-0.5">hello@abhilashs.in <span class="text-xs font-normal text-slate-400">(Replace)</span></p>
-                </div>
-                <span class="w-9 h-9 rounded-full bg-slate-100 text-obsidian flex items-center justify-center">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Right Form -->
-          <div class="lg:col-span-7 reveal">
-            <form id="contact-form" novalidate class="rounded-3xl bg-white border border-slatex-line p-7 sm:p-9 shadow-sm space-y-5">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div>
-                  <label for="f-name" class="block text-xs font-semibold text-obsidian mb-1.5">Name *</label>
-                  <input id="f-name" type="text" placeholder="Your full name" class="w-full px-4 py-3 rounded-xl bg-slatex-canvas border border-slatex-line text-sm text-obsidian placeholder:text-slate-400 focus:outline-none focus:border-obsidian focus:bg-white transition-colors" required />
-                  <p id="err-name" class="hidden mt-1 text-xs text-rose-600 font-medium">Please enter your name.</p>
-                </div>
-
-                <div>
-                  <label for="f-company" class="block text-xs font-semibold text-obsidian mb-1.5">Role / Company *</label>
-                  <input id="f-company" type="text" placeholder="e.g., Branch Manager, ABC Jewellers" class="w-full px-4 py-3 rounded-xl bg-slatex-canvas border border-slatex-line text-sm text-obsidian placeholder:text-slate-400 focus:outline-none focus:border-obsidian focus:bg-white transition-colors" required />
-                  <p id="err-company" class="hidden mt-1 text-xs text-rose-600 font-medium">Please enter your role or company.</p>
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div>
-                  <label for="f-team" class="block text-xs font-semibold text-obsidian mb-1.5">Team Size *</label>
-                  <input id="f-team" type="text" placeholder="e.g., 15 executives / BDOs" class="w-full px-4 py-3 rounded-xl bg-slatex-canvas border border-slatex-line text-sm text-obsidian placeholder:text-slate-400 focus:outline-none focus:border-obsidian focus:bg-white transition-colors" required />
-                  <p id="err-team" class="hidden mt-1 text-xs text-rose-600 font-medium">Please enter your approximate team size.</p>
-                </div>
-
-                <div>
-                  <label for="f-goal" class="block text-xs font-semibold text-obsidian mb-1.5">Primary Goal *</label>
-                  <select id="f-goal" class="w-full px-4 py-3 rounded-xl bg-slatex-canvas border border-slatex-line text-sm text-obsidian focus:outline-none focus:border-obsidian focus:bg-white transition-colors">
-                    <option value="Plan Promotion">Plan Promotion</option>
-                    <option value="Executive Training">Executive Training</option>
-                    <option value="BDO Training">BDO Training</option>
-                  </select>
-                </div>
-              </div>
-
-              <div>
-                <label for="f-message" class="block text-xs font-semibold text-obsidian mb-1.5">Message *</label>
-                <textarea id="f-message" rows="4" placeholder="Share your city, current monthly target, or preferred training dates..." class="w-full px-4 py-3 rounded-xl bg-slatex-canvas border border-slatex-line text-sm text-obsidian placeholder:text-slate-400 focus:outline-none focus:border-obsidian focus:bg-white transition-colors resize-none" required></textarea>
-                <p id="err-message" class="hidden mt-1 text-xs text-rose-600 font-medium">Please enter a short message (at least 10 characters).</p>
-              </div>
-
-              <button type="submit" class="w-full py-3.5 rounded-full bg-obsidian text-white text-sm font-semibold hover:bg-slate-800 transition-colors shadow-sm">
-                Send Inquiry
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
+    <footer>© 2026 Abhilash S</footer>
   </main>
-
-  <!-- ============================================================
-       8. CLEAN FOOTER
-       ============================================================ -->
-  <footer class="border-t border-slatex-line bg-white py-8">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-      <p class="font-semibold text-obsidian">
-        &copy; <span id="year">2026</span> Abhilash S • Gold Saving Plan Specialist &amp; Sales Trainer, India.
-      </p>
-      <div class="flex flex-wrap items-center justify-center gap-6 font-medium">
-        <a href="#services" class="hover:text-obsidian transition-colors">What I Do</a>
-        <a href="#blueprint" class="hover:text-obsidian transition-colors">Training Blueprint</a>
-        <a href="#calculator" class="hover:text-obsidian transition-colors">Calculator</a>
-        <a href="#contact" class="hover:text-obsidian transition-colors">Contact</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Confirmation Toast -->
-  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden max-w-sm rounded-2xl bg-obsidian text-white border border-gold/40 px-5 py-4 shadow-2xl flex items-start gap-3">
-    <span class="w-6 h-6 rounded-full bg-gold text-obsidian flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">
-      ✓
-    </span>
-    <div class="text-xs leading-relaxed">
-      <p class="font-semibold text-sm text-white">Inquiry Received</p>
-      <p class="text-slate-300 mt-0.5">Thanks for reaching out. Abhilash S will get back to you shortly.</p>
-    </div>
-  </div>
-
-  <!-- ============================================================
-       VANILLA JAVASCRIPT
-       ============================================================ -->
-  <script>
-    // Year
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Mobile Menu
-    const mobileBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
-
-    // ------------------------------------------------------------
-    // Interactive Training Blueprint Tabs
-    // ------------------------------------------------------------
-    const blueprintData = {
-      exec: [
-        {
-          num: '01',
-          tag: 'Objection Handling',
-          title: 'Handling “Gold Price Is Too High” Objections',
-          outcome: 'Turn price hesitation into rupee-cost averaging logic that gets families started with a comfortable monthly SIP.',
-        },
-        {
-          num: '02',
-          tag: 'Customer Habits',
-          title: 'Building Monthly Gold SIP Habits',
-          outcome: 'Position the Gold Saving Plan as a disciplined family milestone tool—not just a one-time jewellery purchase.',
-        },
-        {
-          num: '03',
-          tag: 'Floor Scripts',
-          title: 'First-60-Seconds Showroom Pitch',
-          outcome: 'Natural, non-pushy opening lines that move walk-in visitors smoothly from browsing to plan enrollment.',
-        },
-        {
-          num: '04',
-          tag: 'Retention',
-          title: 'Follow-Ups & Renewal Closing',
-          outcome: 'A simple WhatsApp and call rhythm that keeps instalments on time and converts maturing plans into renewals.',
-        },
-      ],
-      bdo: [
-        {
-          num: '01',
-          tag: 'Pipeline',
-          title: 'Daily Lead-to-Enrollment Pipelines',
-          outcome: 'Structure daily field visits, referral asks, and cold outreach into a predictable weekly enrollment funnel.',
-        },
-        {
-          num: '02',
-          tag: 'Territory',
-          title: 'Territory Planning & Target Mapping',
-          outcome: 'Break monthly branch goals into clear daily activity targets across local businesses, families, and communities.',
-        },
-        {
-          num: '03',
-          tag: 'Leadership',
-          title: 'Team Review Cadence & Coaching',
-          outcome: 'Run sharp 15-minute morning huddles and evening reviews that spot bottlenecks early and keep energy high.',
-        },
-        {
-          num: '04',
-          tag: 'Retention',
-          title: 'Collection Protection & Drop-Out Recovery',
-          outcome: 'Proactive tracking systems that reduce missed instalments and recover paused savers before they churn.',
-        },
-      ],
-    };
-
-    const blueprintGrid = document.getElementById('blueprint-grid');
-    const roleTabs = document.querySelectorAll('.role-tab');
-
-    function renderBlueprint(role) {
-      blueprintGrid.innerHTML = blueprintData[role]
-        .map(
-          m => `
-          <div class="rounded-3xl bg-slatex-canvas border border-slatex-line p-7 hover:border-gold/60 hover:bg-white transition-all">
-            <div class="flex items-center justify-between mb-4">
-              <span class="font-display font-bold text-lg text-gold-dark">${m.num}</span>
-              <span class="px-3 py-1 rounded-full bg-white border border-slatex-line text-[11px] font-semibold text-slate-600">${m.tag}</span>
-            </div>
-            <h3 class="font-display font-bold text-xl text-obsidian">${m.title}</h3>
-            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">${m.outcome}</p>
-          </div>
-        `
-        )
-        .join('');
-    }
-
-    roleTabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        roleTabs.forEach(t => {
-          t.className = 'role-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-slate-600 hover:text-obsidian transition-all';
-        });
-        tab.className = 'role-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-obsidian text-white shadow-sm transition-all';
-        renderBlueprint(tab.dataset.role);
-      });
-    });
-    renderBlueprint('exec');
-
-    // ------------------------------------------------------------
-    // Gold Saving Plan Enrollment Calculator (INR Lakhs/Crores)
-    // ------------------------------------------------------------
-    const calcTeam = document.getElementById('calc-team');
-    const calcEnroll = document.getElementById('calc-enroll');
-    const calcValue = document.getElementById('calc-value');
-
-    function formatIndianShort(amount) {
-      if (amount >= 10000000) {
-        return `₹${(amount / 10000000).toFixed(2)} Cr`;
-      }
-      if (amount >= 100000) {
-        return `₹${(amount / 100000).toFixed(2)} Lakhs`;
-      }
-      return `₹${Math.round(amount).toLocaleString('en-IN')}`;
-    }
-
-    function updateCalculator() {
-      const team = Number(calcTeam.value);
-      const enrollPerPerson = Number(calcEnroll.value);
-      const planValue = Number(calcValue.value);
-
-      const monthlyEnrollments = team * enrollPerPerson;
-      const monthlyCollection = monthlyEnrollments * planValue;
-      const annualFund = monthlyCollection * 12;
-
-      document.getElementById('val-team').textContent = `${team}`;
-      document.getElementById('val-enroll').textContent = `${enrollPerPerson} plans`;
-      document.getElementById('val-value').textContent = `₹${planValue.toLocaleString('en-IN')}`;
-
-      document.getElementById('out-enrollments').textContent = monthlyEnrollments.toLocaleString('en-IN');
-      document.getElementById('out-monthly').textContent = formatIndianShort(monthlyCollection);
-      document.getElementById('out-monthly-exact').textContent = `₹${monthlyCollection.toLocaleString('en-IN')} / month`;
-      document.getElementById('out-annual').textContent = formatIndianShort(annualFund);
-      document.getElementById('out-annual-exact').textContent = `₹${annualFund.toLocaleString('en-IN')} annual fund inflow`;
-    }
-
-    [calcTeam, calcEnroll, calcValue].forEach(el => el.addEventListener('input', updateCalculator));
-    updateCalculator();
-
-    // ------------------------------------------------------------
-    // Validated Contact Form + Toast
-    // ------------------------------------------------------------
-    const form = document.getElementById('contact-form');
-    const toast = document.getElementById('toast');
-    let toastTimer;
-
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      const name = document.getElementById('f-name').value.trim();
-      const company = document.getElementById('f-company').value.trim();
-      const team = document.getElementById('f-team').value.trim();
-      const message = document.getElementById('f-message').value.trim();
-
-      let valid = true;
-      document.getElementById('err-name').classList.toggle('hidden', !!name);
-      if (!name) valid = false;
-
-      document.getElementById('err-company').classList.toggle('hidden', !!company);
-      if (!company) valid = false;
-
-      document.getElementById('err-team').classList.toggle('hidden', !!team);
-      if (!team) valid = false;
-
-      document.getElementById('err-message').classList.toggle('hidden', message.length >= 10);
-      if (message.length < 10) valid = false;
-
-      if (valid) {
-        form.reset();
-        toast.classList.remove('hidden');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => toast.classList.add('hidden'), 5000);
-      }
-    });
-
-    // ------------------------------------------------------------
-    // Scroll Reveal Animations
-    // ------------------------------------------------------------
-    const observer = new IntersectionObserver(
-      entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.1 }
-    );
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-  </script>
 </body>
 </html>
-```[cite: 1]
-
-### GitHub-ൽ ലൈവ് ആക്കാൻ:
-1. `abhilashs` repository-ൽ **Add file → Create new file** തുറക്കുക.
-2. പേര് **`index.html`** എന്ന് കൊടുത്ത് മുകളിലെ കോഡ് പേസ്റ്റ് ചെയ്ത് **Commit changes** ക്ലിക്ക് ചെയ്യുക.
-3. **Settings → Pages → Branch**-ൽ **`main`** തിരഞ്ഞെടുത്ത് **Save** ചെയ്യുക. 1–3 മിനിറ്റിന് ശേഷം `[https://abhilashsudevanoffice-stack.github.io/abhilashs/](https://abhilashsudevanoffice-stack.github.io/abhilashs/)` എന്ന ലിങ്കിൽ സൈറ്റ് വരും.
