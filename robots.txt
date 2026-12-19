@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abhilashs-official.github.io/abhilashs/sitemap.xml
