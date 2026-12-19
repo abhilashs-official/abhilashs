@@ -4,11 +4,15 @@
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="4EmZmGnsrhvezRaYeW3gOR1ZgcjMRgL4x81Fpvotzo0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7MC6XF6M8G"></script>
 <script>
 window.dataLayer=window.dataLayer||[];
-window.gtag=window.gtag||function(){dataLayer.push(arguments)};
+function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+try{if(localStorage.getItem('ga_consent')==='granted')gtag('consent','update',{analytics_storage:'granted'})}catch(e){}
+gtag('js',new Date());
+gtag('config','G-7MC6XF6M8G');
 </script>
-<script src="consent.js" defer></script>
 <title>Abhilash Sudevan | Sales Mentor &amp; Gold Saving Plan Guidance in Kerala</title>
 <meta name="description" content="Abhilash Sudevan, Business Development Manager at Centora Gold and Diamonds. Sales mentorship, gold saving plan guidance and career conversations in Kerala.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -142,6 +146,9 @@ details p{margin:0 0 18px;color:var(--muted)}
 .cookie .ok{background:var(--maroon);color:#fff}
 .cookie .no{background:transparent;color:var(--maroon)}
 .cb .wa{bottom:calc(190px + env(safe-area-inset-bottom,0px))}
+.priv{max-width:820px;color:var(--muted)}
+.priv h3{margin:22px 0 6px;color:var(--ink);font-size:1.05rem}
+.priv p,.priv li{font-size:.95rem}
 .footer button{background:none;border:0;padding:0;color:var(--gold);font:inherit;cursor:pointer;text-decoration:underline}
 .welcome{position:fixed;z-index:100;inset:0;display:grid;place-items:center;padding:24px;text-align:center;background:linear-gradient(135deg,#173b34,#102d2b);color:#fffaf0;animation:hide .5s ease 2.6s forwards}
 .welcome p{margin:0}
@@ -200,7 +207,6 @@ html{scroll-behavior:auto}
       <a href="#about">About</a>
       <a href="#services">What I do</a>
       <a href="#mentorship">Mentorship</a>
-      <a href="team.html">Our team</a>
       <a href="#faq">FAQ</a>
       <a class="cta" href="#contact">Get in touch</a>
     </nav>
@@ -222,7 +228,7 @@ html{scroll-behavior:auto}
         <p class="aside">Kerala-based &middot; Serving people across the state</p>
       </div>
       <div class="portrait">
-        <img src="assets/abhilash-sudevan.jpg" srcset="assets/abhilash-sudevan-480.jpg 480w, assets/abhilash-sudevan.jpg 640w" sizes="(max-width: 478px) calc(100vw - 58px), (max-width: 850px) 420px, 430px" alt="Abhilash Sudevan, sales mentor and Business Development Manager in Kerala" width="640" height="640" fetchpriority="high" decoding="async">
+        <picture><source srcset="assets/abhilash-sudevan.webp" type="image/webp"><img src="assets/abhilash-sudevan.jpg" alt="Abhilash Sudevan, sales mentor and Business Development Manager in Kerala" width="640" height="640" fetchpriority="high" decoding="async"></picture>
         <div class="cap"><span>Abhilash Sudevan</span><span>Business Development &middot; Kerala</span></div>
       </div>
     </div>
@@ -312,14 +318,32 @@ html{scroll-behavior:auto}
       </div>
     </div>
   </section>
+  <section class="sec" id="privacy">
+    <div class="wrap">
+      <p class="eyebrow">Privacy</p>
+      <h2>Privacy &amp; cookies</h2>
+      <div class="priv">
+        <p>Last updated: 19 December 2026</p>
+        <h3>What this site collects</h3>
+        <p>If you accept analytics, this site uses Google Analytics to count visits. It records things like pages viewed, clicks on the WhatsApp, phone, email, Instagram and YouTube links, approximate location (city or region), device type and how you reached the site. It does not collect your name, phone number or email address through the website itself.</p>
+        <h3>Cookies</h3>
+        <p>Analytics cookies are used only if you choose Accept. If you choose Decline, no analytics cookies are set. You can change your choice any time using Cookie settings in the footer.</p>
+        <h3>When you contact me</h3>
+        <p>If you message or call me, I use the details you share (such as your name and phone number) only to reply to you and discuss what you asked about. WhatsApp, your phone company and your email provider handle those messages under their own privacy policies.</p>
+        <h3>Third parties</h3>
+        <p>Google (Analytics), WhatsApp, Instagram and YouTube are separate services with their own privacy policies. This site is hosted on GitHub Pages.</p>
+        <h3>Questions or requests</h3>
+        <p>To ask about your information or request deletion of anything you have shared with me, email <a href="mailto:abhilashsudevan.office@gmail.com">abhilashsudevan.office@gmail.com</a>.</p>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">
   <div class="wrap">
     <span>&copy; 2026 Abhilash Sudevan</span>
     <span>Centora Gold and Diamonds &middot; Kerala, India</span>
-    <a href="team.html">Our team</a>
-    <a href="privacy.html">Privacy &amp; cookies</a>
+    <a href="#privacy">Privacy</a>
     <button type="button" id="cookie-settings">Cookie settings</button>
     <a href="#main">Back to top &uarr;</a>
   </div>
@@ -328,7 +352,7 @@ html{scroll-behavior:auto}
 <a class="wa" href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%27d%20like%20to%20learn%20more." target="_blank" rel="noopener noreferrer" aria-label="Chat with Abhilash on WhatsApp">Chat on WhatsApp</a>
 
 <div class="cookie" id="cookie" role="region" aria-label="Cookie notice" hidden>
-  <p>This site loads Google Analytics only after you accept. Choose Decline to keep analytics off. <a href="privacy.html">Privacy details</a></p>
+  <p>This site uses Google Analytics cookies to count visits and understand which links people use. Choose Accept to allow them or Decline to keep them off. <a href="#privacy">Privacy details</a></p>
   <div class="btns"><button type="button" class="ok" id="cookie-accept">Accept</button><button type="button" class="no" id="cookie-decline">Decline</button></div>
 </div>
 
@@ -348,6 +372,29 @@ html{scroll-behavior:auto}
     b.innerHTML=o?"&times;":"&#9776;";
   });
   n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",closeMenu)});
+  var cb=document.getElementById("cookie");
+  function showCookie(){cb.hidden=false;document.body.classList.add("cb")}
+  function setConsent(v){
+    try{localStorage.setItem("ga_consent",v)}catch(e){}
+    if(typeof gtag==="function")gtag("consent","update",{analytics_storage:v});
+    cb.hidden=true;document.body.classList.remove("cb");
+  }
+  var saved=null;try{saved=localStorage.getItem("ga_consent")}catch(e){}
+  if(!saved)showCookie();
+  document.getElementById("cookie-accept").addEventListener("click",function(){setConsent("granted")});
+  document.getElementById("cookie-decline").addEventListener("click",function(){setConsent("denied")});
+  document.getElementById("cookie-settings").addEventListener("click",showCookie);
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[href]");
+    if(!a||typeof gtag!=="function")return;
+    var h=a.getAttribute("href"),n=null;
+    if(h.indexOf("wa.me")>-1)n="whatsapp_click";
+    else if(h.indexOf("tel:")===0)n="phone_click";
+    else if(h.indexOf("mailto:")===0)n="email_click";
+    else if(h.indexOf("instagram.com")>-1)n="instagram_click";
+    else if(h.indexOf("youtube.com")>-1)n="youtube_click";
+    if(n)gtag("event",n,{link_url:h,link_text:(a.textContent||"").trim().slice(0,60)});
+  });
 })();
 </script>
 </body>
