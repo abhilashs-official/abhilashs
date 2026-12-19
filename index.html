@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f9ff">
-  <meta name="description" content="Meet Abhilash Sudevan, Business Development Manager at Centora Gold and Diamonds, offering practical sales mentorship and guidance in Kerala.">
+  <meta name="theme-color" content="#171a16">
+  <meta name="description" content="Abhilash Sudevan is a Business Development Manager at Centora Gold and Diamonds, sharing practical sales mentorship and gold saving plan guidance in Kerala.">
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="4EmZmGnsrhvezRaYeW3gOR1ZgcjMRgL4x81Fpvotzo0">
   <link rel="canonical" href="https://abhilashs-official.github.io/abhilashs/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <title>Abhilash Sudevan | Sales Mentor in Kerala</title>
+  <title>Abhilash Sudevan — Sales Mentor &amp; Business Development Manager</title>
+
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Abhilash Sudevan | Sales Mentor in Kerala">
-  <meta property="og:description" content="Practical sales mentorship and guidance for people exploring Kerala's gold sector.">
+  <meta property="og:title" content="Abhilash Sudevan — Sales Mentor in Kerala">
+  <meta property="og:description" content="Practical sales mentorship and gold saving plan guidance from Abhilash Sudevan in Kerala.">
   <meta property="og:url" content="https://abhilashs-official.github.io/abhilashs/">
   <meta property="og:image" content="https://abhilashs-official.github.io/abhilashs/assets/abhilash-sudevan.jpg">
   <meta property="og:image:alt" content="Portrait of Abhilash Sudevan">
@@ -24,10 +25,18 @@
     "name": "Abhilash Sudevan",
     "alternateName": ["Abhilash S", "Abhilash"],
     "jobTitle": "Business Development Manager",
-    "worksFor": {"@type": "Organization", "name": "Centora Gold and Diamonds"},
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Centora Gold and Diamonds"
+    },
+    "description": "Sales mentor and gold saving plan guide based in Kerala, India.",
     "telephone": "+91-79949-47681",
     "email": "abhilashsudevan.office@gmail.com",
-    "address": {"@type": "PostalAddress", "addressRegion": "Kerala", "addressCountry": "IN"},
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Kerala",
+      "addressCountry": "IN"
+    },
     "url": "https://abhilashs-official.github.io/abhilashs/",
     "sameAs": [
       "https://www.instagram.com/abhilashs_official/",
@@ -39,152 +48,298 @@
   <style>
     :root {
       color-scheme: light;
-      --ink: #17233b;
-      --blue: #2867e8;
-      --blue-dark: #194fbf;
-      --blue-pale: #eaf1ff;
-      --gold: #c49343;
-      --paper: #fff;
-      --canvas: #f6f9ff;
-      --muted: #657187;
-      --line: #e2e8f2;
-      --radius: 22px;
+      --ink: #171a16;
+      --ink-soft: #252a23;
+      --paper: #f7f6f0;
+      --white: #fffefa;
+      --lime: #d3f36b;
+      --muted: #73766e;
+      --line: #dedfd6;
+      --max: 1180px;
     }
+
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { margin: 0; color: var(--ink); background: var(--paper); font-family: Arial, "Segoe UI", sans-serif; line-height: 1.65; }
-    a { color: inherit; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
     img { display: block; max-width: 100%; }
+    a { color: inherit; }
     button, a { -webkit-tap-highlight-color: transparent; }
-    button:focus-visible, a:focus-visible { outline: 3px solid #8db4ff; outline-offset: 3px; }
-    .container { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
-    .skip-link { position: fixed; z-index: 50; top: -80px; left: 16px; padding: 10px 14px; border-radius: 8px; background: white; box-shadow: 0 4px 16px #17233b22; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #6c8c20; outline-offset: 4px; }
+    .wrap { width: min(var(--max), calc(100% - 64px)); margin-inline: auto; }
+    .skip-link {
+      position: fixed;
+      z-index: 99;
+      top: -80px;
+      left: 16px;
+      padding: 10px 15px;
+      border-radius: 6px;
+      background: var(--lime);
+      color: var(--ink);
+      font-weight: 700;
+    }
     .skip-link:focus { top: 16px; }
 
-    .site-header { position: sticky; z-index: 30; top: 0; border-bottom: 1px solid #e8edf5; background: #ffffffed; backdrop-filter: blur(14px); }
-    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-size: .98rem; font-weight: 750; letter-spacing: -.02em; }
-    .brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 13px; background: var(--ink); color: white; font-weight: 800; letter-spacing: -.06em; }
-    .nav-links { display: flex; align-items: center; gap: 30px; }
-    .nav-links a { color: #536078; font-size: .92rem; font-weight: 650; text-decoration: none; }
-    .nav-links a:hover { color: var(--blue); }
-    .nav-links .nav-contact { padding: 10px 19px; border-radius: 999px; background: var(--blue); color: white; }
+    .topline { height: 7px; background: var(--lime); }
+    .header { position: sticky; z-index: 20; top: 0; border-bottom: 1px solid #252a2314; background: #f7f6f0ed; backdrop-filter: blur(12px); }
+    .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+    .monogram {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--lime);
+      font-family: Georgia, serif;
+      font-size: .9rem;
+      font-weight: 700;
+      letter-spacing: -.06em;
+    }
+    .brand-name { font-size: .95rem; font-weight: 750; letter-spacing: -.02em; }
+    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links a { color: #53574e; font-size: .88rem; font-weight: 650; text-decoration: none; }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-links .nav-contact { padding: 11px 18px; border-radius: 999px; background: var(--ink); color: white; }
+    .nav-links .nav-contact:hover { background: #363b32; }
     .menu-button { display: none; }
 
-    .hero { position: relative; overflow: hidden; background: var(--canvas); }
-    .hero::before { position: absolute; top: -230px; right: -120px; width: 670px; height: 670px; border: 1px solid #dce7fb; border-radius: 50%; content: ""; }
-    .hero::after { position: absolute; top: -160px; right: -50px; width: 530px; height: 530px; border: 1px solid #e6edfa; border-radius: 50%; content: ""; }
-    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.06fr .94fr; align-items: center; gap: 74px; min-height: 620px; padding-block: 62px; }
-    .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: var(--blue); font-size: .76rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
-    .eyebrow::before { width: 24px; height: 2px; background: var(--gold); content: ""; }
+    .hero { overflow: hidden; background: var(--ink); color: var(--white); }
+    .hero-inner {
+      min-height: 635px;
+      display: grid;
+      grid-template-columns: 1.08fr .92fr;
+      align-items: center;
+      gap: 76px;
+      padding-block: 70px;
+    }
+    .kicker {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin: 0 0 23px;
+      color: var(--lime);
+      font-size: .73rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .kicker::before { width: 26px; height: 2px; background: var(--lime); content: ""; }
     h1, h2, h3, p { margin-top: 0; }
-    h1 { max-width: 650px; margin-bottom: 20px; font-size: clamp(3.35rem, 6vw, 5.7rem); font-weight: 750; letter-spacing: -.075em; line-height: .99; }
-    h1 span { display: block; color: var(--blue); }
-    .hero-role { margin: 0 0 16px; color: #35435c; font-size: 1.13rem; font-weight: 700; }
-    .hero-role b { color: var(--gold); }
-    .hero-copy { max-width: 530px; margin-bottom: 0; color: var(--muted); font-size: 1.08rem; line-height: 1.8; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .button { min-height: 50px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 21px; border: 1px solid transparent; border-radius: 999px; font-size: .94rem; font-weight: 750; text-decoration: none; transition: background .16s ease, box-shadow .16s ease, transform .16s ease; }
-    .button:hover { transform: translateY(-1px); }
-    .button-primary { background: var(--blue); color: white; box-shadow: 0 6px 16px #2867e833; }
-    .button-primary:hover { background: var(--blue-dark); box-shadow: 0 8px 20px #2867e844; }
-    .button-secondary { border-color: #c9d2e0; background: white; color: var(--ink); }
-    .button-secondary:hover { border-color: #9db8ec; background: #fafdff; }
-    .hero-note { display: flex; align-items: center; gap: 9px; margin: 24px 0 0; color: #707c90; font-size: .86rem; }
-    .hero-note svg { flex: 0 0 18px; color: var(--blue); }
-    .portrait-card { width: min(100%, 455px); justify-self: end; padding: 12px; border: 1px solid #fff; border-radius: 30px; background: #fff; box-shadow: 0 24px 70px #253c6520; }
-    .portrait-card img { width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 22px; object-fit: cover; object-position: center; }
-    .portrait-caption { display: flex; align-items: center; gap: 12px; padding: 14px 8px 3px; }
-    .caption-mark { width: 38px; height: 38px; flex: 0 0 38px; display: grid; place-items: center; border-radius: 12px; background: var(--blue-pale); color: var(--blue); }
-    .portrait-caption strong { display: block; font-size: .84rem; line-height: 1.35; }
-    .portrait-caption small { display: block; margin-top: 2px; color: var(--muted); font-size: .72rem; }
+    h1 {
+      max-width: 680px;
+      margin-bottom: 22px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(4rem, 7.2vw, 6.7rem);
+      font-weight: 500;
+      letter-spacing: -.075em;
+      line-height: .96;
+    }
+    h1 span { color: var(--lime); }
+    .hero-role { margin: 0 0 17px; color: #f0efe8; font-size: 1.03rem; font-weight: 650; }
+    .hero-role span { color: var(--lime); padding-inline: 5px; }
+    .hero-copy { max-width: 510px; margin-bottom: 0; color: #bfc2b8; font-size: 1.05rem; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button {
+      min-height: 50px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 21px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: .9rem;
+      font-weight: 750;
+      text-decoration: none;
+      transition: transform .18s ease, background .18s ease, border-color .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-lime { background: var(--lime); color: var(--ink); }
+    .button-lime:hover { background: #e0ff88; }
+    .button-outline { border-color: #ffffff52; color: white; }
+    .button-outline:hover { border-color: var(--lime); }
+    .hero-aside { margin: 25px 0 0; color: #a7aaa0; font-size: .82rem; }
+    .portrait-side { position: relative; width: min(100%, 470px); justify-self: end; }
+    .portrait-side::before {
+      position: absolute;
+      inset: 20px -20px -20px 20px;
+      border: 1px solid #d3f36b66;
+      border-radius: 8px;
+      content: "";
+    }
+    .portrait {
+      position: relative;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      border: 1px solid #ffffff25;
+      border-radius: 8px;
+      background: #45101d;
+      object-fit: contain;
+    }
+    .portrait-label {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 17px;
+      color: #c7c9c1;
+      font-size: .78rem;
+    }
+    .portrait-label span:last-child { color: var(--lime); }
 
-    .proof-strip { position: relative; z-index: 2; margin-top: -1px; border-block: 1px solid var(--line); background: white; }
-    .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
-    .proof-item { display: flex; align-items: center; gap: 14px; min-height: 100px; padding: 18px 30px; }
-    .proof-item + .proof-item { border-left: 1px solid var(--line); }
-    .proof-icon { width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center; border-radius: 14px; background: var(--blue-pale); color: var(--blue); }
-    .proof-item strong { display: block; font-size: .92rem; }
-    .proof-item small { color: var(--muted); font-size: .8rem; }
+    .intro-bar { border-bottom: 1px solid var(--line); background: var(--white); }
+    .intro-row { min-height: 106px; display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: center; }
+    .intro-point { display: flex; align-items: center; gap: 13px; padding: 17px 22px; }
+    .intro-point:first-child { padding-left: 0; }
+    .intro-point + .intro-point { border-left: 1px solid var(--line); }
+    .intro-index { color: #879246; font-family: Georgia, serif; font-size: 1.15rem; }
+    .intro-point strong { display: block; font-size: .87rem; }
+    .intro-point small { color: var(--muted); font-size: .76rem; }
 
-    .section { padding: 100px 0; }
-    .section-tint { background: var(--canvas); }
-    .section-head { max-width: 680px; margin-bottom: 42px; }
-    .section-head h2, .about-title, .contact-title { margin-bottom: 16px; font-size: clamp(2.2rem, 4vw, 3.5rem); font-weight: 700; letter-spacing: -.06em; line-height: 1.08; }
-    .section-head > p:last-child { max-width: 590px; margin-bottom: 0; color: var(--muted); font-size: 1.04rem; }
-    .about-grid { display: grid; grid-template-columns: .92fr 1.08fr; align-items: start; gap: 90px; }
-    .about-title { max-width: 440px; }
-    .about-copy { color: #58647a; font-size: 1.03rem; }
+    .section { padding-block: 105px; }
+    .section-head { max-width: 670px; margin-bottom: 42px; }
+    .eyebrow {
+      margin-bottom: 15px;
+      color: #6d7f2e;
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    .section h2 {
+      margin-bottom: 17px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.6rem, 5vw, 4.5rem);
+      font-weight: 500;
+      letter-spacing: -.06em;
+      line-height: 1.03;
+    }
+    .section-lead { max-width: 580px; margin-bottom: 0; color: var(--muted); font-size: 1.02rem; }
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 105px; align-items: start; }
+    .about-grid .section-head { margin: 0; }
+    .about-copy { padding-top: 3px; color: #555950; font-size: 1.02rem; }
     .about-copy p { margin-bottom: 18px; }
-    .notice { margin-top: 25px; padding: 17px 20px; border: 1px solid #dce7fb; border-radius: 13px; background: #f7faff; color: #596781; font-size: .88rem; }
-    .notice strong { color: var(--ink); }
+    .honesty-note { margin-top: 26px; padding: 18px 20px; border-left: 3px solid #a6c54b; background: #eef0e5; color: #5e6256; font-size: .88rem; }
+    .honesty-note strong { color: var(--ink); }
 
-    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .service-card { min-height: 270px; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: white; box-shadow: 0 4px 14px #263b5c08; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
-    .service-card:hover { transform: translateY(-4px); border-color: #c7d7f4; box-shadow: 0 14px 32px #263b5c12; }
-    .service-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 15px; background: var(--blue-pale); color: var(--blue); }
-    .service-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
-    .service-card h3 { margin: 28px 0 10px; font-size: 1.15rem; letter-spacing: -.02em; }
-    .service-card p { margin-bottom: 0; color: var(--muted); font-size: .94rem; }
+    .services { background: #eceee5; }
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .service-card {
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+      padding: 26px;
+      border: 1px solid #d9dccf;
+      border-radius: 8px;
+      background: var(--white);
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    .service-card:hover { transform: translateY(-4px); border-color: #a6bc62; }
+    .service-top { display: flex; align-items: center; justify-content: space-between; color: #7a8358; }
+    .service-number { font-family: Georgia, serif; font-size: 1.1rem; }
+    .service-symbol { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: #edf0e3; color: #63772a; font-size: 1rem; }
+    .service-card h3 { margin: auto 0 10px; padding-top: 44px; font-size: 1.18rem; letter-spacing: -.025em; }
+    .service-card p { margin-bottom: 0; color: var(--muted); font-size: .9rem; }
 
-    .training-layout { display: grid; grid-template-columns: .82fr 1.18fr; align-items: start; gap: 68px; }
-    .training-layout .section-head { margin-bottom: 0; }
-    .audience-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .audience-item { display: flex; align-items: flex-start; gap: 13px; min-height: 112px; padding: 19px; border: 1px solid var(--line); border-radius: 16px; background: white; }
-    .check { width: 25px; height: 25px; flex: 0 0 25px; display: grid; place-items: center; border-radius: 50%; background: #edf4ff; color: var(--blue); font-size: .76rem; font-weight: 800; }
-    .audience-item strong { display: block; margin-bottom: 4px; font-size: .93rem; }
-    .audience-item span:last-child { color: var(--muted); font-size: .82rem; line-height: 1.5; }
-    .training-note { grid-column: 1 / -1; margin: 8px 0 0; color: var(--muted); font-size: .85rem; }
+    .journey-grid { display: grid; grid-template-columns: .83fr 1.17fr; gap: 88px; align-items: start; }
+    .journey-grid .section-head { margin-bottom: 0; }
+    .audience-list { border-top: 1px solid var(--line); }
+    .audience-row { display: grid; grid-template-columns: 48px 1fr; gap: 15px; padding: 19px 0; border-bottom: 1px solid var(--line); }
+    .audience-row .num { color: #78843d; font-family: Georgia, serif; font-size: 1.05rem; }
+    .audience-row strong { display: block; margin-bottom: 2px; font-size: .96rem; }
+    .audience-row p { margin-bottom: 0; color: var(--muted); font-size: .86rem; }
+    .journey-note { margin: 17px 0 0; color: var(--muted); font-size: .81rem; }
 
-    .contact-section { padding: 88px 0; background: #172943; color: white; }
-    .contact-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 72px; }
-    .contact-section .eyebrow { color: #a9c5ff; }
-    .contact-title { max-width: 500px; }
-    .contact-copy { max-width: 460px; margin-bottom: 28px; color: #cfdaeb; }
-    .contact-action { background: white; color: #172943; box-shadow: none; }
-    .contact-action:hover { background: #edf4ff; }
-    .contact-list { display: grid; gap: 10px; }
-    .contact-list a { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 15px 18px; border: 1px solid #ffffff2b; border-radius: 13px; background: #ffffff0b; text-decoration: none; transition: background .16s ease, border-color .16s ease; }
-    .contact-list a:hover { border-color: #ffffff65; background: #ffffff14; }
-    .contact-list small { display: block; color: #a9c5ff; font-size: .69rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
-    .contact-list span:last-child { color: #c6d6f1; font-size: 1.1rem; }
-    footer { padding: 24px 0; border-top: 1px solid #ffffff1a; background: #122139; color: #bac6d8; font-size: .83rem; }
-    .footer-row { display: flex; justify-content: space-between; gap: 20px; }
+    .contact { background: var(--lime); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .contact .eyebrow { color: #465622; }
+    .contact h2 { max-width: 550px; }
+    .contact-copy { max-width: 480px; color: #424a31; font-size: 1rem; }
+    .contact .button { background: var(--ink); color: white; }
+    .contact .button:hover { background: #30362a; }
+    .contact-links { display: grid; gap: 9px; }
+    .contact-links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 15px 18px;
+      border: 1px solid #28331730;
+      border-radius: 7px;
+      background: #ffffff55;
+      text-decoration: none;
+      transition: background .16s ease, transform .16s ease;
+    }
+    .contact-links a:hover { transform: translateX(3px); background: #ffffffa8; }
+    .contact-links small { display: block; color: #586733; font-size: .67rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .contact-links .arrow { color: #4a5927; }
+    .footer { padding: 25px 0; background: var(--ink); color: #c1c4ba; font-size: .8rem; }
+    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer a { color: var(--lime); text-decoration: none; }
 
-    @media (max-width: 860px) {
-      .container { width: min(100% - 36px, 680px); }
-      .nav { min-height: 68px; }
-      .menu-button { width: 48px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 12px; background: white; color: var(--ink); font-size: 1.25rem; }
-      .nav-links { position: absolute; top: 68px; left: 18px; right: 18px; display: none; gap: 4px; padding: 10px; border: 1px solid var(--line); border-radius: 16px; background: white; box-shadow: 0 18px 44px #17233b1a; }
+    @media (max-width: 850px) {
+      .wrap { width: min(100% - 40px, 650px); }
+      .nav { min-height: 70px; }
+      .menu-button {
+        width: 44px;
+        height: 44px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: transparent;
+        color: var(--ink);
+        font-size: 1.3rem;
+      }
+      .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 16px;
+        left: 16px;
+        display: none;
+        gap: 0;
+        padding: 9px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--white);
+        box-shadow: 0 14px 35px #171a1620;
+      }
       .nav-links.open { display: grid; }
       .nav-links a { padding: 12px 14px; }
-      .nav-links .nav-contact { text-align: center; }
-      .hero-grid { grid-template-columns: 1fr; gap: 40px; min-height: 0; padding-block: 55px 64px; }
-      .hero-copy { max-width: 600px; }
-      .portrait-card { width: min(100% - 16px, 500px); justify-self: center; }
-      .proof-grid { grid-template-columns: 1fr; padding-block: 8px; }
-      .proof-item { min-height: 76px; padding: 12px 5px; }
-      .proof-item + .proof-item { border-top: 1px solid var(--line); border-left: 0; }
-      .section { padding: 76px 0; }
-      .about-grid, .training-layout, .contact-layout { grid-template-columns: 1fr; gap: 34px; }
+      .nav-links .nav-contact { margin-top: 5px; text-align: center; }
+      .hero-inner { min-height: 0; grid-template-columns: 1fr; gap: 42px; padding-block: 60px 66px; }
+      .portrait-side { width: min(100% - 18px, 500px); justify-self: center; }
+      .intro-row { grid-template-columns: 1fr; padding-block: 8px; }
+      .intro-point { padding: 13px 0; }
+      .intro-point + .intro-point { border-top: 1px solid var(--line); border-left: 0; }
+      .section { padding-block: 78px; }
+      .about-grid, .journey-grid, .contact-grid { grid-template-columns: 1fr; gap: 35px; }
       .about-grid { gap: 18px; }
-      .training-layout .section-head { margin-bottom: 0; }
-      .contact-section { padding: 72px 0; }
-      .services-grid { grid-template-columns: 1fr; }
-      .service-card { min-height: 0; }
-      .service-card h3 { margin-top: 22px; }
-      .footer-row { flex-direction: column; gap: 5px; }
+      .service-grid { grid-template-columns: 1fr; }
+      .service-card { min-height: 215px; }
+      .service-card h3 { padding-top: 28px; }
+      .contact-grid { gap: 34px; }
+      .footer-row { align-items: flex-start; flex-direction: column; gap: 5px; }
     }
     @media (max-width: 480px) {
-      .container { width: calc(100% - 32px); }
-      h1 { font-size: clamp(3rem, 14vw, 4rem); }
-      .hero-role { font-size: 1rem; }
-      .hero-copy { font-size: 1rem; }
-      .actions { display: grid; grid-template-columns: 1fr 1fr; }
-      .button { padding-inline: 14px; font-size: .87rem; }
-      .audience-list { grid-template-columns: 1fr; }
-      .audience-item { min-height: 0; }
-      .contact-title, .section-head h2, .about-title { font-size: 2.25rem; }
+      .wrap { width: calc(100% - 32px); }
+      .hero-inner { padding-block: 48px 55px; }
+      h1 { font-size: clamp(3.55rem, 16vw, 4.5rem); }
+      .hero-role { font-size: .92rem; }
+      .hero-copy { font-size: .98rem; }
+      .hero-actions { display: grid; grid-template-columns: 1fr; }
+      .button { width: 100%; }
+      .portrait-side { width: min(100% - 10px, 420px); }
+      .section h2 { font-size: 2.65rem; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -194,151 +349,135 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container nav">
+  <div class="topline" aria-hidden="true"></div>
+  <header class="header">
+    <div class="wrap nav">
       <a class="brand" href="#" aria-label="Abhilash Sudevan home">
-        <span class="brand-mark" aria-hidden="true">AS</span>
-        <span>Abhilash Sudevan</span>
+        <span class="monogram" aria-hidden="true">AS</span>
+        <span class="brand-name">Abhilash Sudevan</span>
       </a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">☰</button>
-      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">☰</button>
+      <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#services">How I help</a>
-        <a href="#training">Who it's for</a>
-        <a class="nav-contact" href="#contact">Let's talk</a>
+        <a href="#services">What I do</a>
+        <a href="#mentorship">Mentorship</a>
+        <a class="nav-contact" href="#contact">Get in touch</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow">Sales mentorship · Kerala, India</p>
-          <h1>Abhilash <span>Sudevan.</span></h1>
-          <p class="hero-role">Business Development Manager <b>·</b> Centora Gold and Diamonds</p>
-          <p class="hero-copy">I help people understand gold saving plans, build practical sales skills, and explore opportunities in Kerala's gold sector.</p>
-          <div class="actions">
-            <a class="button button-primary" href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%27d%20like%20to%20learn%20more." target="_blank" rel="noopener noreferrer">
-              <span>Start a conversation</span><span aria-hidden="true">↗</span>
-            </a>
-            <a class="button button-secondary" href="#services">Explore how I help</a>
+      <div class="wrap hero-inner">
+        <div>
+          <p class="kicker">Sales mentorship · Kerala, India</p>
+          <h1>Abhilash<br><span>Sudevan.</span></h1>
+          <p class="hero-role">Business Development Manager <span>·</span> Centora Gold and Diamonds</p>
+          <p class="hero-copy">I help people understand gold saving plans, build confidence in sales, and explore career opportunities with practical, straightforward guidance.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%27d%20like%20to%20learn%20more." target="_blank" rel="noopener noreferrer">Let's talk on WhatsApp <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#services">Explore what I do <span aria-hidden="true">↓</span></a>
           </div>
-          <p class="hero-note">
-            <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5v4.8l3 1.8"/></svg>
-            Practical guidance. Clear next steps. No pressure.
-          </p>
+          <p class="hero-aside">Kerala-based · Serving people across the state</p>
         </div>
-        <div class="portrait-card">
-          <img src="assets/abhilash-sudevan.jpg" alt="Abhilash Sudevan, Business Development Manager" width="640" height="640" fetchpriority="high">
-          <div class="portrait-caption">
-            <span class="caption-mark" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="m9 9 2 2 4-4"/></svg>
-            </span>
-            <span><strong>Mentorship that starts with listening</strong><small>Based in Kerala, India</small></span>
-          </div>
+        <div class="portrait-side">
+          <img class="portrait" src="assets/abhilash-sudevan.jpg" alt="Portrait of Abhilash Sudevan" width="640" height="640" fetchpriority="high">
+          <div class="portrait-label"><span>Abhilash Sudevan</span><span>Business Development · Kerala</span></div>
         </div>
       </div>
     </section>
 
-    <div class="proof-strip" aria-label="Areas of focus">
-      <div class="container proof-grid">
-        <div class="proof-item">
-          <span class="proof-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></span>
-          <span><strong>Understand the plan</strong><small>Features and official terms</small></span>
-        </div>
-        <div class="proof-item">
-          <span class="proof-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></span>
-          <span><strong>Build real skills</strong><small>Communication and customer care</small></span>
-        </div>
-        <div class="proof-item">
-          <span class="proof-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-          <span><strong>Explore your options</strong><small>Flexible roles and mentorship</small></span>
-        </div>
+    <div class="intro-bar" aria-label="Areas of focus">
+      <div class="wrap intro-row">
+        <div class="intro-point"><span class="intro-index">01</span><span><strong>Understand the plan</strong><small>Features and official terms</small></span></div>
+        <div class="intro-point"><span class="intro-index">02</span><span><strong>Build real skills</strong><small>Sales and communication</small></span></div>
+        <div class="intro-point"><span class="intro-index">03</span><span><strong>Explore your options</strong><small>Career and mentorship</small></span></div>
       </div>
     </div>
 
     <section class="section" id="about">
-      <div class="container about-grid">
-        <div>
+      <div class="wrap about-grid">
+        <div class="section-head">
           <p class="eyebrow">A little about me</p>
-          <h2 class="about-title">Good work begins with good guidance.</h2>
+          <h2>Good work starts with a real conversation.</h2>
         </div>
         <div class="about-copy">
           <p>I'm Abhilash Sudevan, a Business Development Manager at Centora Gold and Diamonds. Alongside my work, I mentor people who want to grow their confidence in sales and customer service.</p>
-          <p>My approach is straightforward: understand the person, explain the opportunity clearly, and help them decide on a next step that feels right for them. I work with people across Kerala, including job seekers, homemakers and aspiring professionals.</p>
-          <div class="notice"><strong>Clear and transparent:</strong> Plan features, eligibility, payment terms and compensation depend on the relevant company's official terms. Individual outcomes vary; income is not guaranteed.</div>
+          <p>My approach is straightforward: understand the person, explain the opportunity clearly, and help them decide on a next step that feels right for them. I work with job seekers, homemakers and aspiring professionals across Kerala.</p>
+          <div class="honesty-note"><strong>Clear and transparent:</strong> Plan features, eligibility, payment terms and compensation depend on the relevant company's official terms. Individual outcomes vary; income is not guaranteed.</div>
         </div>
       </div>
     </section>
 
-    <section class="section section-tint" id="services">
-      <div class="container">
+    <section class="section services" id="services">
+      <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">How I can help</p>
-          <h2>Helpful guidance, from first question to next step.</h2>
-          <p>Whether you're curious about a plan or considering a sales role, start with the information you need to make your own decision.</p>
+          <p class="eyebrow">What I do</p>
+          <h2>Useful guidance. No unnecessary noise.</h2>
+          <p class="section-lead">Start with what you want to understand. We'll take it one step at a time.</p>
         </div>
-        <div class="services-grid">
+        <div class="service-grid">
           <article class="service-card">
-            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.1-1.3-2-3-2s-3 .9-3 2 1.3 2 3 2 3 .9 3 2-1.3 2-3 2-3-.9-3-2"/></svg></span>
+            <div class="service-top"><span class="service-number">01</span><span class="service-symbol" aria-hidden="true">↗</span></div>
             <h3>Gold plan guidance</h3>
-            <p>Talk through plan features, payment terms and official conditions so you know what to check before deciding.</p>
+            <p>Talk through plan features, payment terms and official conditions before you make a decision.</p>
           </article>
           <article class="service-card">
-            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z"/><path d="m14 6 4 4"/></svg></span>
+            <div class="service-top"><span class="service-number">02</span><span class="service-symbol" aria-hidden="true">✳</span></div>
             <h3>Sales skills &amp; mentorship</h3>
-            <p>Practice clear communication, customer care and professional follow-up with practical, one-to-one guidance.</p>
+            <p>Build confidence in communication, customer care and professional follow-up through practical guidance.</p>
           </article>
           <article class="service-card">
-            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg></span>
+            <div class="service-top"><span class="service-number">03</span><span class="service-symbol" aria-hidden="true">→</span></div>
             <h3>Career conversations</h3>
-            <p>Learn about role expectations and available full-time or part-time options before choosing what suits you.</p>
+            <p>Ask about role expectations and available full-time or part-time opportunities in the sector.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="training">
-      <div class="container training-layout">
+    <section class="section" id="mentorship">
+      <div class="wrap journey-grid">
         <div class="section-head">
-          <p class="eyebrow">Who it's for</p>
-          <h2>Make room for a new skill.</h2>
-          <p>You don't need to have everything figured out. Bring your questions and we'll talk through what the work involves.</p>
-          <a class="button button-secondary" href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%20have%20a%20question%20about%20training." target="_blank" rel="noopener noreferrer">Ask about training <span aria-hidden="true">↗</span></a>
+          <p class="eyebrow">Mentorship</p>
+          <h2>Curious about a new direction?</h2>
+          <p class="section-lead">Bring your questions. Learn what the work involves, then decide if it's right for you.</p>
         </div>
-        <div class="audience-list">
-          <div class="audience-item"><span class="check" aria-hidden="true">01</span><span><strong>Job seekers</strong><span>Explore practical skills and role expectations.</span></span></div>
-          <div class="audience-item"><span class="check" aria-hidden="true">02</span><span><strong>Homemakers</strong><span>Ask about flexible work and what it involves.</span></span></div>
-          <div class="audience-item"><span class="check" aria-hidden="true">03</span><span><strong>Young professionals</strong><span>Build confidence in communication and sales.</span></span></div>
-          <div class="audience-item"><span class="check" aria-hidden="true">04</span><span><strong>Career changers</strong><span>Have an honest conversation about the field.</span></span></div>
-          <p class="training-note">Role availability, eligibility and compensation are determined by the company and its official terms.</p>
+        <div>
+          <div class="audience-list">
+            <div class="audience-row"><span class="num">01</span><span><strong>Job seekers</strong><p>Explore practical skills and understand the role.</p></span></div>
+            <div class="audience-row"><span class="num">02</span><span><strong>Homemakers</strong><p>Ask about flexible work and what it involves.</p></span></div>
+            <div class="audience-row"><span class="num">03</span><span><strong>Young professionals</strong><p>Build confidence in sales and customer service.</p></span></div>
+            <div class="audience-row"><span class="num">04</span><span><strong>Career changers</strong><p>Have an open conversation about the field.</p></span></div>
+          </div>
+          <p class="journey-note">Availability, eligibility and compensation depend on the relevant company's official terms.</p>
         </div>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="container contact-layout">
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid section">
         <div>
-          <p class="eyebrow">Let's connect</p>
-          <h2 class="contact-title">A good first step is a conversation.</h2>
-          <p class="contact-copy">Have a question about training, sales or gold saving plans? Reach out directly. I'll be happy to point you in the right direction.</p>
-          <a class="button contact-action" href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%27d%20like%20to%20connect." target="_blank" rel="noopener noreferrer">Message me on WhatsApp <span aria-hidden="true">↗</span></a>
+          <p class="eyebrow">Get in touch</p>
+          <h2>A good first step is saying hello.</h2>
+          <p class="contact-copy">Questions about training, sales or gold saving plans? Reach out directly and let's have a conversation.</p>
+          <a class="button" href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%27d%20like%20to%20connect." target="_blank" rel="noopener noreferrer">Message me on WhatsApp <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="contact-list" aria-label="Other ways to connect">
-          <a href="tel:+917994947681"><span><small>Phone</small>+91 79949 47681</span><span aria-hidden="true">→</span></a>
-          <a href="mailto:abhilashsudevan.office@gmail.com"><span><small>Email</small>abhilashsudevan.office@gmail.com</span><span aria-hidden="true">→</span></a>
-          <a href="https://www.instagram.com/abhilashs_official/" target="_blank" rel="noopener noreferrer"><span><small>Instagram</small>@abhilashs_official</span><span aria-hidden="true">↗</span></a>
-          <a href="https://www.youtube.com/@abhilashs_official" target="_blank" rel="noopener noreferrer"><span><small>YouTube</small>@abhilashs_official</span><span aria-hidden="true">↗</span></a>
+        <div class="contact-links" aria-label="Contact and social links">
+          <a href="tel:+917994947681"><span><small>Phone</small>+91 79949 47681</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="mailto:abhilashsudevan.office@gmail.com"><span><small>Email</small>abhilashsudevan.office@gmail.com</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/abhilashs_official/" target="_blank" rel="noopener noreferrer"><span><small>Instagram</small>@abhilashs_official</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.youtube.com/@abhilashs_official" target="_blank" rel="noopener noreferrer"><span><small>YouTube</small>@abhilashs_official</span><span class="arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-row">
+  <footer class="footer">
+    <div class="wrap footer-row">
       <span>© 2026 Abhilash Sudevan</span>
       <span>Centora Gold and Diamonds · Kerala, India</span>
+      <a href="#main">Back to top ↑</a>
     </div>
   </footer>
 
@@ -349,7 +488,7 @@
     menuButton.addEventListener("click", () => {
       const isOpen = navigation.classList.toggle("open");
       menuButton.setAttribute("aria-expanded", String(isOpen));
-      menuButton.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+      menuButton.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
       menuButton.textContent = isOpen ? "×" : "☰";
     });
 
@@ -357,7 +496,7 @@
       link.addEventListener("click", () => {
         navigation.classList.remove("open");
         menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Open navigation menu");
+        menuButton.setAttribute("aria-label", "Open menu");
         menuButton.textContent = "☰";
       });
     });
@@ -366,7 +505,7 @@
       if (event.key === "Escape" && navigation.classList.contains("open")) {
         navigation.classList.remove("open");
         menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Open navigation menu");
+        menuButton.setAttribute("aria-label", "Open menu");
         menuButton.textContent = "☰";
         menuButton.focus();
       }
