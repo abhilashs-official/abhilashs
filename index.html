@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="4EmZmGnsrhvezRaYeW3gOR1ZgcjMRgL4x81Fpvotzo0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7MC6XF6M8G"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());
+gtag('config','G-7MC6XF6M8G');
+</script>
 <title>Abhilash Sudevan | Sales Mentor &amp; Gold Saving Plan Guidance in Kerala</title>
 <meta name="description" content="Abhilash Sudevan, Business Development Manager at Centora Gold and Diamonds. Sales mentorship, gold saving plan guidance and career conversations in Kerala.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -324,6 +331,17 @@ html{scroll-behavior:auto}
     b.innerHTML=o?"&times;":"&#9776;";
   });
   n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",closeMenu)});
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[href]");
+    if(!a||typeof gtag!=="function")return;
+    var h=a.getAttribute("href"),n=null;
+    if(h.indexOf("wa.me")>-1)n="whatsapp_click";
+    else if(h.indexOf("tel:")===0)n="phone_click";
+    else if(h.indexOf("mailto:")===0)n="email_click";
+    else if(h.indexOf("instagram.com")>-1)n="instagram_click";
+    else if(h.indexOf("youtube.com")>-1)n="youtube_click";
+    if(n)gtag("event",n,{link_url:h,link_text:(a.textContent||"").trim().slice(0,60)});
+  });
 })();
 </script>
 </body>
