@@ -286,6 +286,157 @@
     .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .footer a { color: var(--lime); text-decoration: none; }
 
+    .welcome-open { overflow: hidden; }
+    .festive-overlay {
+      position: fixed;
+      z-index: 100;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      overflow: auto;
+      padding: 30px;
+      background: #101e1cf2;
+      backdrop-filter: blur(8px);
+      animation: welcome-fade-in .55s ease both;
+    }
+    .festive-overlay[hidden] { display: none; }
+    .festive-card {
+      position: relative;
+      isolation: isolate;
+      width: min(990px, 100%);
+      min-height: 535px;
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      align-items: center;
+      overflow: hidden;
+      border: 1px solid #d6bd8255;
+      border-radius: 22px;
+      background:
+        radial-gradient(ellipse at 74% 42%, #285c4d 0%, transparent 42%),
+        linear-gradient(135deg, #173b34, #102d2b 68%, #142f2b);
+      color: #fffaf0;
+      box-shadow: 0 30px 100px #0007;
+    }
+    .festive-card::before, .festive-card::after {
+      position: absolute;
+      z-index: -1;
+      inset: -100% 0 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(3px 3px at 30px 40px, #fff 98%, transparent),
+        radial-gradient(2px 2px at 80px 120px, #f8e9c9 98%, transparent),
+        radial-gradient(2px 2px at 145px 75px, #fff 98%, transparent),
+        radial-gradient(3px 3px at 190px 165px, #ffffffd9 98%, transparent);
+      background-size: 220px 210px;
+      content: "";
+      animation: snowfall 12s linear infinite;
+    }
+    .festive-card::after {
+      opacity: .44;
+      background-size: 150px 170px;
+      animation-duration: 19s;
+      animation-delay: -7s;
+    }
+    .festive-message { position: relative; z-index: 2; padding: 68px 0 68px 66px; }
+    .festive-overline { margin: 0 0 14px; color: #e5cb91; font-size: .72rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+    .festive-title {
+      margin: 0 0 16px;
+      color: #fffaf0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.9rem, 5.2vw, 4.65rem);
+      font-weight: 500;
+      letter-spacing: -.055em;
+      line-height: .98;
+    }
+    .festive-title span { display: block; color: #e2c47e; font-size: .74em; font-style: italic; }
+    .festive-copy { max-width: 375px; margin: 0; color: #d5e0d9; font-size: 1rem; }
+    .festive-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 13px; margin-top: 29px; }
+    .enter-button {
+      min-height: 49px;
+      padding: 12px 21px;
+      border: 0;
+      border-radius: 999px;
+      background: #e4ca8b;
+      color: #1b3029;
+      cursor: pointer;
+      font: inherit;
+      font-size: .9rem;
+      font-weight: 800;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .enter-button:hover { transform: translateY(-2px); background: #f0dda9; }
+    .skip-button {
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 0;
+      background: transparent;
+      color: #e5ede8;
+      cursor: pointer;
+      font: inherit;
+      font-size: .86rem;
+      text-decoration: underline;
+      text-decoration-color: #ffffff70;
+      text-underline-offset: 4px;
+    }
+    .sound-toggle {
+      position: absolute;
+      z-index: 4;
+      top: 20px;
+      right: 20px;
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      border: 1px solid #ffffff50;
+      border-radius: 999px;
+      background: #ffffff12;
+      color: #fffaf0;
+      cursor: pointer;
+      font: inherit;
+      font-size: .78rem;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+      transition: background .2s ease, border-color .2s ease;
+    }
+    .sound-toggle:hover { border-color: #e4ca8b; background: #ffffff20; }
+    .sound-toggle-icon { color: #e4ca8b; font-size: 1.05rem; }
+    .sound-toggle.is-floating {
+      position: fixed;
+      top: auto;
+      right: 20px;
+      bottom: 20px;
+      border-color: #3b2027;
+      background: #3b2027;
+      color: #fffaf0;
+      box-shadow: 0 8px 24px #0003;
+    }
+    .festive-art { position: relative; align-self: stretch; display: grid; place-items: center; min-height: 450px; padding: 60px 35px 35px 0; }
+    .festive-art::before {
+      position: absolute;
+      width: min(90%, 390px);
+      aspect-ratio: 1;
+      border: 1px solid #e8d39c35;
+      border-radius: 50%;
+      box-shadow: 0 0 80px #dfc67b13, inset 0 0 65px #dfc67b0b;
+      content: "";
+      animation: halo-glow 4s ease-in-out infinite;
+    }
+    .festive-tree { position: relative; z-index: 1; width: min(100%, 410px); overflow: visible; filter: drop-shadow(0 18px 22px #06191577); }
+    .tree-sway { transform-origin: 50% 88%; animation: tree-sway 5s ease-in-out infinite; }
+    .tree-star { transform-origin: 180px 29px; animation: star-glow 2.4s ease-in-out infinite; }
+    .light-string { fill: none; stroke: #d9c487; stroke-width: 2; }
+    .tree-light { stroke: #173b34; stroke-width: 1; animation: bulb-glow 2s ease-in-out infinite alternate; }
+    .tree-light:nth-of-type(2n) { animation-delay: .6s; }
+    .tree-light:nth-of-type(3n) { animation-delay: 1.1s; }
+    .festive-bottom-note { position: absolute; right: 30px; bottom: 18px; color: #d5e0d988; font-size: .67rem; letter-spacing: .12em; text-transform: uppercase; }
+    @keyframes welcome-fade-in { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes snowfall { from { transform: translateY(-5%); } to { transform: translateY(42%); } }
+    @keyframes halo-glow { 0%, 100% { opacity: .55; transform: scale(.98); } 50% { opacity: 1; transform: scale(1.02); } }
+    @keyframes tree-sway { 0%, 100% { transform: rotate(-.5deg); } 50% { transform: rotate(.5deg); } }
+    @keyframes star-glow { 0%, 100% { opacity: .8; filter: drop-shadow(0 0 4px #f4d88a); } 50% { opacity: 1; filter: drop-shadow(0 0 12px #fff0b0); } }
+    @keyframes bulb-glow { from { opacity: .55; filter: drop-shadow(0 0 2px currentColor); } to { opacity: 1; filter: drop-shadow(0 0 8px currentColor); } }
+
     @media (max-width: 850px) {
       .wrap { width: min(100% - 40px, 650px); }
       .nav { min-height: 70px; }
@@ -329,6 +480,14 @@
       .service-card h3 { padding-top: 28px; }
       .contact-grid { gap: 34px; }
       .footer-row { align-items: flex-start; flex-direction: column; gap: 5px; }
+      .festive-overlay { padding: 18px; }
+      .festive-card { min-height: 0; grid-template-columns: 1fr; }
+      .festive-message { padding: 74px 32px 5px; }
+      .festive-title { max-width: 520px; font-size: clamp(3rem, 9vw, 4.2rem); }
+      .festive-art { min-height: 315px; padding: 0 25px 42px; }
+      .festive-tree { width: min(78%, 330px); }
+      .festive-art::before { width: min(75%, 290px); }
+      .festive-bottom-note { right: 24px; bottom: 13px; }
     }
     @media (max-width: 480px) {
       .wrap { width: calc(100% - 32px); }
@@ -340,15 +499,84 @@
       .button { width: 100%; }
       .portrait-side { width: min(100% - 10px, 420px); }
       .section h2 { font-size: 2.65rem; }
+      .festive-overlay { align-items: start; padding: 12px; }
+      .festive-card { border-radius: 16px; }
+      .festive-message { padding: 72px 22px 0; }
+      .festive-overline { font-size: .65rem; }
+      .festive-title { font-size: clamp(2.8rem, 13vw, 3.8rem); }
+      .festive-copy { font-size: .91rem; }
+      .festive-actions { margin-top: 20px; }
+      .enter-button { flex: 1; }
+      .festive-art { min-height: 280px; padding-inline: 8px; }
+      .festive-tree { width: min(80%, 300px); }
+      .sound-toggle { top: 14px; right: 14px; }
+      .sound-toggle.is-floating { top: auto; right: 14px; bottom: 14px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; }
+      .festive-overlay, .festive-card::before, .festive-card::after, .festive-art::before,
+      .tree-sway, .tree-star, .tree-light { animation: none !important; }
     }
   </style>
 </head>
-<body>
+<body class="welcome-open">
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="festive-overlay" id="festive-welcome" role="dialog" aria-modal="true" aria-labelledby="festive-title" aria-describedby="festive-copy">
+    <div class="festive-card">
+      <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Turn festive music on">
+        <span class="sound-toggle-icon" aria-hidden="true">♪</span>
+        <span id="sound-label">Sound off</span>
+      </button>
+      <div class="festive-message">
+        <p class="festive-overline">A little festive hello from Abhilash</p>
+        <p class="festive-title" id="festive-title">Merry Christmas <span>&amp; Happy New Year</span></p>
+        <p class="festive-copy" id="festive-copy">Wishing you and your loved ones a season filled with warmth, joy and wonderful new beginnings.</p>
+        <div class="festive-actions">
+          <button class="enter-button" id="enter-website" type="button">Enter website <span aria-hidden="true">→</span></button>
+          <button class="skip-button" id="skip-intro" type="button">Skip intro</button>
+        </div>
+      </div>
+      <div class="festive-art" aria-hidden="true">
+        <svg class="festive-tree" viewBox="0 0 360 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g class="tree-sway">
+            <path d="M180 67 132 137h27l-47 65h36l-58 78h180l-58-78h36l-47-65h27L180 67Z" fill="#32634E"/>
+            <path d="m180 91-35 52h24l-43 59h32l-49 66h142l-49-66h32l-43-59h24l-35-52Z" fill="#3E765C"/>
+            <path d="M171 279h18v54h-18z" fill="#9A6943"/>
+            <path class="light-string" d="M155 140c12 13 39 13 51 0m-68 61c18 15 68 15 85 0m-104 78c26 18 98 18 122 0"/>
+            <circle class="tree-light" cx="153" cy="142" r="5" fill="#F6D782" color="#F6D782"/>
+            <circle class="tree-light" cx="203" cy="145" r="4" fill="#E88D78" color="#E88D78"/>
+            <circle class="tree-light" cx="144" cy="202" r="4" fill="#A8D9C0" color="#A8D9C0"/>
+            <circle class="tree-light" cx="185" cy="208" r="5" fill="#F6D782" color="#F6D782"/>
+            <circle class="tree-light" cx="218" cy="202" r="4" fill="#E88D78" color="#E88D78"/>
+            <circle class="tree-light" cx="129" cy="278" r="4" fill="#E88D78" color="#E88D78"/>
+            <circle class="tree-light" cx="166" cy="286" r="5" fill="#F6D782" color="#F6D782"/>
+            <circle class="tree-light" cx="204" cy="287" r="4" fill="#A8D9C0" color="#A8D9C0"/>
+            <circle class="tree-light" cx="231" cy="276" r="5" fill="#F6D782" color="#F6D782"/>
+            <circle cx="158" cy="178" r="6" fill="#D87969"/>
+            <circle cx="207" cy="235" r="6" fill="#D87969"/>
+            <circle cx="148" cy="257" r="5" fill="#E7C77E"/>
+            <g class="tree-star">
+              <path d="m180 30 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2 7-15Z" fill="#F0D98F"/>
+              <circle cx="180" cy="52" r="27" fill="#F0D98F" opacity=".12"/>
+            </g>
+          </g>
+          <path d="M56 337c25-8 43-8 67 0 23 8 46 8 69 0 24-8 48-8 72 0 18 6 30 6 44 2" stroke="#DCE9DF" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+          <g>
+            <path d="M72 302h52v39H72z" fill="#A44D48"/>
+            <path d="M95 302h8v39h-8z" fill="#E5C47D"/>
+            <path d="M67 294h62v11H67z" fill="#C86A5D"/>
+            <path d="M96 294c-16-2-18-16-8-17 8-1 12 8 12 17Zm4 0c16-2 18-16 8-17-8-1-12 8-12 17Z" fill="#E5C47D"/>
+            <path d="M236 311h44v30h-44z" fill="#D1AA66"/>
+            <path d="M254 311h7v30h-7z" fill="#F3E4BD"/>
+            <path d="M231 303h54v10h-54z" fill="#E1BD79"/>
+            <path d="M257 303c-14-2-15-13-7-14 6 0 10 7 10 14Zm3 0c14-2 15-13 7-14-6 0-10 7-10 14Z" fill="#F3E4BD"/>
+          </g>
+        </svg>
+        <span class="festive-bottom-note">Warm wishes · Abhilash</span>
+      </div>
+    </div>
+  </div>
   <div class="topline" aria-hidden="true"></div>
   <header class="header">
     <div class="wrap nav">
@@ -484,6 +712,17 @@
   <script>
     const menuButton = document.querySelector(".menu-button");
     const navigation = document.querySelector(".nav-links");
+    const welcomeOverlay = document.querySelector("#festive-welcome");
+    const enterButton = document.querySelector("#enter-website");
+    const skipButton = document.querySelector("#skip-intro");
+    const soundButton = document.querySelector("#sound-toggle");
+    const soundLabel = document.querySelector("#sound-label");
+    let musicEnabled = false;
+    let audioContext;
+    let masterVolume;
+    let melodyTimer;
+    let noteIndex = 0;
+    const melody = [392, 523.25, 587.33, 659.25, 587.33, 523.25, 440, 523.25, 392, 329.63, 392, 523.25];
 
     menuButton.addEventListener("click", () => {
       const isOpen = navigation.classList.toggle("open");
@@ -500,6 +739,141 @@
         menuButton.textContent = "☰";
       });
     });
+
+    function updateSoundControl() {
+      soundButton.setAttribute("aria-pressed", String(musicEnabled));
+      soundButton.setAttribute("aria-label", musicEnabled ? "Mute festive music" : "Play festive music");
+      soundLabel.textContent = musicEnabled ? "Sound on" : "Sound off";
+    }
+
+    function playChime(frequency) {
+      const now = audioContext.currentTime;
+      const fundamental = audioContext.createOscillator();
+      const overtone = audioContext.createOscillator();
+      const fundamentalGain = audioContext.createGain();
+      const overtoneGain = audioContext.createGain();
+
+      fundamental.type = "sine";
+      fundamental.frequency.setValueAtTime(frequency, now);
+      overtone.type = "sine";
+      overtone.frequency.setValueAtTime(frequency * 2.01, now);
+
+      fundamentalGain.gain.setValueAtTime(0.0001, now);
+      fundamentalGain.gain.exponentialRampToValueAtTime(0.16, now + 0.035);
+      fundamentalGain.gain.exponentialRampToValueAtTime(0.0001, now + 1.65);
+      overtoneGain.gain.setValueAtTime(0.0001, now);
+      overtoneGain.gain.exponentialRampToValueAtTime(0.045, now + 0.025);
+      overtoneGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.85);
+
+      fundamental.connect(fundamentalGain);
+      overtone.connect(overtoneGain);
+      fundamentalGain.connect(masterVolume);
+      overtoneGain.connect(masterVolume);
+      fundamental.start(now);
+      overtone.start(now);
+      fundamental.stop(now + 1.7);
+      overtone.stop(now + 0.9);
+    }
+
+    async function startMusic() {
+      if (!("AudioContext" in window) || !musicEnabled) return;
+
+      if (!audioContext) {
+        audioContext = new AudioContext();
+        masterVolume = audioContext.createGain();
+        masterVolume.gain.setValueAtTime(0.0001, audioContext.currentTime);
+        masterVolume.connect(audioContext.destination);
+      }
+
+      await audioContext.resume();
+      masterVolume.gain.cancelScheduledValues(audioContext.currentTime);
+      masterVolume.gain.setTargetAtTime(0.24, audioContext.currentTime, 0.35);
+
+      if (!melodyTimer) {
+        playChime(melody[noteIndex++ % melody.length]);
+        melodyTimer = window.setInterval(() => {
+          if (musicEnabled && audioContext.state === "running") {
+            playChime(melody[noteIndex++ % melody.length]);
+          }
+        }, 1050);
+      }
+    }
+
+    function stopMusic() {
+      musicEnabled = false;
+      updateSoundControl();
+      window.clearInterval(melodyTimer);
+      melodyTimer = undefined;
+
+      if (audioContext && masterVolume) {
+        masterVolume.gain.cancelScheduledValues(audioContext.currentTime);
+        masterVolume.gain.setTargetAtTime(0.0001, audioContext.currentTime, 0.12);
+      }
+    }
+
+    function dismissWelcome() {
+      welcomeOverlay.hidden = true;
+      welcomeOverlay.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("welcome-open");
+      soundButton.classList.add("is-floating");
+      document.body.append(soundButton);
+      document.querySelector("#main").setAttribute("tabindex", "-1");
+      document.querySelector("#main").focus({ preventScroll: true });
+    }
+
+    soundButton.addEventListener("click", async () => {
+      if (musicEnabled) {
+        stopMusic();
+        return;
+      }
+
+      musicEnabled = true;
+      updateSoundControl();
+      try {
+        await startMusic();
+      } catch {
+        musicEnabled = false;
+        soundLabel.textContent = "Sound unavailable";
+        soundButton.setAttribute("aria-label", "Festive music is unavailable");
+        soundButton.setAttribute("aria-pressed", "false");
+      }
+    });
+
+    enterButton.addEventListener("click", async () => {
+      if (musicEnabled) {
+        try {
+          await startMusic();
+        } catch {
+          stopMusic();
+        }
+      }
+      dismissWelcome();
+    });
+
+    skipButton.addEventListener("click", dismissWelcome);
+
+    welcomeOverlay.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        dismissWelcome();
+        return;
+      }
+
+      if (event.key === "Tab") {
+        const controls = [...welcomeOverlay.querySelectorAll("button:not(:disabled)")];
+        const first = controls[0];
+        const last = controls[controls.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    });
+
+    enterButton.focus({ preventScroll: true });
 
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && navigation.classList.contains("open")) {
