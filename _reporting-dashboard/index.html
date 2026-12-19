@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#3b2027">
+  <title>Team Reports | Abhilash Sudevan</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="lib/rankings.js"></script>
+  <script defer src="lib/csv.js"></script>
+  <script defer src="demo-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Abhilash Sudevan <span>Team reports</span></a>
+    <div id="account" class="account" hidden>
+      <span id="account-name"></span>
+      <button id="sign-out" class="button button-quiet" type="button">Sign out</button>
+    </div>
+    <button id="leave-demo" class="button button-quiet" type="button" hidden>Back to sign in</button>
+  </header>
+
+  <main class="shell">
+    <div class="notice" role="note">
+      <strong>Prototype only — fictional demo data.</strong>
+      Sign-in and live reports require Vercel and Supabase configuration. Do not enter real customer or collection data in this preview.
+    </div>
+
+    <section id="login-panel" class="panel login-panel">
+      <p class="eyebrow">Private team dashboard</p>
+      <h1>Sign in to team reports</h1>
+      <p class="muted">Use your invited team account to view customer and collection rankings.</p>
+      <form id="login-form">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button class="button button-primary" type="submit">Sign in</button>
+        <p id="login-error" class="error" role="alert" hidden></p>
+      </form>
+      <div class="demo-action">
+        <span>Preview the layout with sample values instead.</span>
+        <button id="show-demo" class="button button-secondary" type="button">Open demo</button>
+      </div>
+    </section>
+
+    <section id="dashboard" hidden>
+      <div class="page-heading">
+        <div>
+          <p id="member-role" class="eyebrow">Business Development Officer</p>
+          <h1>Team performance</h1>
+          <p class="muted">Rankings update from the selected billing export.</p>
+        </div>
+        <div class="period-control">
+          <label for="period">Report view</label>
+          <select id="period">
+            <option value="month">Monthly</option>
+            <option value="all-time">All-time</option>
+          </select>
+          <input id="report-month" type="month" aria-label="Reporting month">
+        </div>
+      </div>
+
+      <p id="data-message" class="data-message" role="status" hidden></p>
+
+      <div class="summary-grid">
+        <article class="summary-card">
+          <span id="customer-label">Members reporting</span>
+          <strong id="customer-total">0</strong>
+        </article>
+        <article class="summary-card">
+          <span id="collection-label">Monthly collection</span>
+          <strong id="collection-total">₹0</strong>
+        </article>
+      </div>
+
+      <div class="rank-grid">
+        <section class="panel">
+          <h2>Live customer ranking</h2>
+          <p class="muted">Current active-customer count from the selected report.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Rank</th><th>Team member</th><th>Live customers</th></tr></thead>
+              <tbody id="customer-ranking"></tbody>
+            </table>
+          </div>
+        </section>
+        <section class="panel">
+          <h2 id="collection-heading">Monthly collection ranking</h2>
+          <p class="muted">Collection amounts are displayed in Indian rupees.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Rank</th><th>Team member</th><th>Collection</th></tr></thead>
+              <tbody id="collection-ranking"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <section id="import-panel" class="panel import-panel" hidden>
+        <div>
+          <h2>Import billing report</h2>
+          <p class="muted">Upload a CSV export. Matching report-month rows are replaced and rankings recalculate.</p>
+        </div>
+        <form id="import-form">
+          <label for="csv-file">CSV report</label>
+          <input id="csv-file" type="file" accept=".csv,text/csv" required>
+          <button class="button button-primary" type="submit">Import CSV</button>
+          <p id="import-message" role="status" hidden></p>
+        </form>
+        <a href="sample-report.csv" download>Download the fake CSV template</a>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
