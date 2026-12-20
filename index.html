@@ -4,11 +4,16 @@
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="4EmZmGnsrhvezRaYeW3gOR1ZgcjMRgL4x81Fpvotzo0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className+=" js"</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7MC6XF6M8G"></script>
 <script>
 window.dataLayer=window.dataLayer||[];
-window.gtag=window.gtag||function(){dataLayer.push(arguments)};
+function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+try{if(localStorage.getItem('ga_consent')==='granted')gtag('consent','update',{analytics_storage:'granted'})}catch(e){}
+gtag('js',new Date());
+gtag('config','G-7MC6XF6M8G');
 </script>
-<script src="consent.js" defer></script>
 <title>Abhilash Sudevan | Sales Mentor &amp; Gold Saving Plan Guidance in Kerala</title>
 <meta name="description" content="Abhilash Sudevan, Business Development Manager at Centora Gold and Diamonds. Sales mentorship, gold saving plan guidance and career conversations in Kerala.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -142,6 +147,9 @@ details p{margin:0 0 18px;color:var(--muted)}
 .cookie .ok{background:var(--maroon);color:#fff}
 .cookie .no{background:transparent;color:var(--maroon)}
 .cb .wa{bottom:calc(190px + env(safe-area-inset-bottom,0px))}
+.priv{max-width:820px;color:var(--muted)}
+.priv h3{margin:22px 0 6px;color:var(--ink);font-size:1.05rem}
+.priv p,.priv li{font-size:.95rem}
 .footer button{background:none;border:0;padding:0;color:var(--gold);font:inherit;cursor:pointer;text-decoration:underline}
 .welcome{position:fixed;z-index:100;inset:0;display:grid;place-items:center;padding:24px;text-align:center;background:linear-gradient(135deg,#173b34,#102d2b);color:#fffaf0;animation:hide .5s ease 2.6s forwards}
 .welcome p{margin:0}
@@ -178,6 +186,28 @@ html{scroll-behavior:auto}
 *,*::before,*::after{transition-duration:.01ms!important}
 .welcome{animation-duration:.01ms;animation-delay:0s}
 }
+
+.hero{background:radial-gradient(900px 520px at 88% 12%,#7a334266,transparent 62%),radial-gradient(620px 420px at 0% 100%,#c5a16b26,transparent 60%),var(--maroon)}
+.portrait img{box-shadow:0 24px 70px #0007}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.chips li{padding:7px 14px;border:1px solid #c5a16b66;border-radius:999px;background:#c5a16b14;color:#ecd9b5;font-size:.8rem;font-weight:650}
+.card{border-top:3px solid var(--gold)}
+.card .n{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#f1e9dd;color:var(--gold-d);font-size:1rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px;counter-reset:st}
+.step{position:relative;padding:28px 24px 24px;border:1px solid var(--line);border-radius:12px;background:var(--white)}
+.step::before{counter-increment:st;content:"0" counter(st);display:block;margin-bottom:14px;color:var(--gold);font:500 2.6rem/1 Georgia,serif}
+.step h3{margin:0 0 8px;font-size:1.15rem}
+.step p{margin:0;color:var(--muted);font-size:.93rem}
+.dark{background:var(--maroon);color:var(--white)}
+.dark h2{color:#fff}
+.dark .eyebrow{color:var(--gold)}
+.dark .sub,.dark .row p,.dark .small{color:#d6c9c5}
+.dark .rows,.dark .row{border-color:#ffffff24}
+.dark .row b{color:var(--gold)}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none;transition:opacity .6s ease,transform .2s ease,border-color .2s ease}
+@media(max-width:850px){.steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -200,8 +230,6 @@ html{scroll-behavior:auto}
       <a href="#about">About</a>
       <a href="#services">What I do</a>
       <a href="#mentorship">Mentorship</a>
-      <a href="team.html">Our team</a>
-      <a href="#guides">Guides</a>
       <a href="#faq">FAQ</a>
       <a class="cta" href="#contact">Get in touch</a>
     </nav>
@@ -221,9 +249,10 @@ html{scroll-behavior:auto}
           <a class="btn btn-out" href="#services">Explore what I do &darr;</a>
         </div>
         <p class="aside">Kerala-based &middot; Serving people across the state</p>
+        <ul class="chips"><li>Kerala-wide guidance</li><li>Official terms explained</li><li>No income promises</li></ul>
       </div>
       <div class="portrait">
-        <img src="assets/abhilash-sudevan-480.jpg" srcset="assets/abhilash-sudevan-480.jpg 480w, assets/abhilash-sudevan.jpg 640w" sizes="(max-width: 478px) calc(100vw - 58px), (max-width: 850px) 420px, 430px" alt="Abhilash Sudevan, sales mentor and Business Development Manager in Kerala" width="640" height="640" fetchpriority="high" loading="eager" decoding="async">
+        <picture><source srcset="assets/abhilash-sudevan.webp" type="image/webp"><img src="assets/abhilash-sudevan.jpg" alt="Abhilash Sudevan, sales mentor and Business Development Manager in Kerala" width="640" height="640" fetchpriority="high" decoding="async"></picture>
         <div class="cap"><span>Abhilash Sudevan</span><span>Business Development &middot; Kerala</span></div>
       </div>
     </div>
@@ -264,7 +293,20 @@ html{scroll-behavior:auto}
     </div>
   </section>
 
-  <section class="sec" id="mentorship">
+    <section class="sec" id="process">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Three simple steps.</h2>
+      <p class="sub">No pressure and no jargon. You decide the pace.</p>
+      <div class="steps">
+        <div class="step"><h3>Say hello</h3><p>Message me on WhatsApp or call. Tell me briefly what you want to know.</p></div>
+        <div class="step"><h3>Have an honest conversation</h3><p>I listen first, then explain the plan, the work or the skills clearly, including the official terms.</p></div>
+        <div class="step"><h3>Decide your next step</h3><p>Take your time. Join, ask more questions, or simply walk away with better clarity.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark" id="mentorship">
     <div class="wrap two">
       <div>
         <p class="eyebrow">Mentorship</p>
@@ -293,31 +335,6 @@ html{scroll-behavior:auto}
         <details><summary>Is income guaranteed?</summary><p>No. Compensation depends on the relevant company's official terms and individual outcomes vary. Income is not guaranteed.</p></details>
         <details><summary>Are part-time or flexible roles available?</summary><p>Availability and eligibility depend on the company's official terms. Message me to ask about current full-time or part-time opportunities.</p></details>
         <details><summary>How can I contact Abhilash Sudevan?</summary><p>You can message on WhatsApp or call +91 79949 47681, email abhilashsudevan.office@gmail.com, or reach out on Instagram and YouTube at @abhilashs_official.</p></details>
-      <section id="guides" style="background-color: #F6F2EC; color: #2A161A; padding: 64px 6%; border-top: 1px solid rgba(59, 30, 36, 0.1);">
-  <div style="max-width: 960px; margin: 0 auto;">
-    <span style="display: block; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #9B753D; font-weight: 600; margin-bottom: 10px;">
-      Helpful Guides · Kerala
-    </span>
-    <h2 style="font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: 500; margin-bottom: 24px; color: #2A161A;">
-      Practical notes before you decide.
-    </h2>
-
-    <div style="background-color: #EFEAE1; border-left: 3px solid #C8A26A; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px;">
-      <div style="max-width: 620px;">
-        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.35rem; color: #3B1E24; margin-bottom: 8px;">
-          Gold Saving Plan Guide: 5 Things to Check Before You Join
-        </h3>
-        <p style="color: #5C4B4E; font-size: 0.96rem; margin: 0;">
-          Monthly tenure, making charges, gold rate calculation, exit rules, and receipt transparency—explained clearly with zero pressure.
-        </p>
-      </div>
-      <a href="gold-saving-plan-guide.html" style="background-color: #3B1E24; color: #F6F2EC; padding: 12px 22px; border-radius: 999px; font-size: 0.92rem; font-weight: 500; text-decoration: none; white-space: nowrap;">
-        Read Guide →
-      </a>
-    </div>
-  </div>
-</section>
-
       </div>
     </div>
   </section>
@@ -338,14 +355,32 @@ html{scroll-behavior:auto}
       </div>
     </div>
   </section>
+  <section class="sec" id="privacy">
+    <div class="wrap">
+      <p class="eyebrow">Privacy</p>
+      <h2>Privacy &amp; cookies</h2>
+      <div class="priv">
+        <p>Last updated: 19 December 2026</p>
+        <h3>What this site collects</h3>
+        <p>If you accept analytics, this site uses Google Analytics to count visits. It records things like pages viewed, clicks on the WhatsApp, phone, email, Instagram and YouTube links, approximate location (city or region), device type and how you reached the site. It does not collect your name, phone number or email address through the website itself.</p>
+        <h3>Cookies</h3>
+        <p>Analytics cookies are used only if you choose Accept. If you choose Decline, no analytics cookies are set. You can change your choice any time using Cookie settings in the footer.</p>
+        <h3>When you contact me</h3>
+        <p>If you message or call me, I use the details you share (such as your name and phone number) only to reply to you and discuss what you asked about. WhatsApp, your phone company and your email provider handle those messages under their own privacy policies.</p>
+        <h3>Third parties</h3>
+        <p>Google (Analytics), WhatsApp, Instagram and YouTube are separate services with their own privacy policies. This site is hosted on GitHub Pages.</p>
+        <h3>Questions or requests</h3>
+        <p>To ask about your information or request deletion of anything you have shared with me, email <a href="mailto:abhilashsudevan.office@gmail.com">abhilashsudevan.office@gmail.com</a>.</p>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">
   <div class="wrap">
     <span>&copy; 2026 Abhilash Sudevan</span>
     <span>Centora Gold and Diamonds &middot; Kerala, India</span>
-    <a href="team.html">Our team</a>
-    <a href="privacy.html">Privacy &amp; cookies</a>
+    <a href="#privacy">Privacy</a>
     <button type="button" id="cookie-settings">Cookie settings</button>
     <a href="#main">Back to top &uarr;</a>
   </div>
@@ -354,7 +389,7 @@ html{scroll-behavior:auto}
 <a class="wa" href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%27d%20like%20to%20learn%20more." target="_blank" rel="noopener noreferrer" aria-label="Chat with Abhilash on WhatsApp">Chat on WhatsApp</a>
 
 <div class="cookie" id="cookie" role="region" aria-label="Cookie notice" hidden>
-  <p>This site uses Google Analytics cookies to count visits and understand which links people use. Choose Accept to allow them or Decline to keep them off. <a href="privacy.html">Privacy details</a></p>
+  <p>This site uses Google Analytics cookies to count visits and understand which links people use. Choose Accept to allow them or Decline to keep them off. <a href="#privacy">Privacy details</a></p>
   <div class="btns"><button type="button" class="ok" id="cookie-accept">Accept</button><button type="button" class="no" id="cookie-decline">Decline</button></div>
 </div>
 
@@ -374,6 +409,33 @@ html{scroll-behavior:auto}
     b.innerHTML=o?"&times;":"&#9776;";
   });
   n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",closeMenu)});
+  var cb=document.getElementById("cookie");
+  function showCookie(){cb.hidden=false;document.body.classList.add("cb")}
+  function setConsent(v){
+    try{localStorage.setItem("ga_consent",v)}catch(e){}
+    if(typeof gtag==="function")gtag("consent","update",{analytics_storage:v});
+    cb.hidden=true;document.body.classList.remove("cb");
+  }
+  var saved=null;try{saved=localStorage.getItem("ga_consent")}catch(e){}
+  if(!saved)showCookie();
+  document.getElementById("cookie-accept").addEventListener("click",function(){setConsent("granted")});
+  document.getElementById("cookie-decline").addEventListener("click",function(){setConsent("denied")});
+  document.getElementById("cookie-settings").addEventListener("click",showCookie);
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a[href]");
+    if(!a||typeof gtag!=="function")return;
+    var h=a.getAttribute("href"),n=null;
+    if(h.indexOf("wa.me")>-1)n="whatsapp_click";
+    else if(h.indexOf("tel:")===0)n="phone_click";
+    else if(h.indexOf("mailto:")===0)n="email_click";
+    else if(h.indexOf("instagram.com")>-1)n="instagram_click";
+    else if(h.indexOf("youtube.com")>-1)n="youtube_click";
+    if(n)gtag("event",n,{link_url:h,link_text:(a.textContent||"").trim().slice(0,60)});
+  });
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
+    document.querySelectorAll(".card,.step,.row,.pt,details,.links-list a").forEach(function(el){el.classList.add("rv");io.observe(el)});
+  }
 })();
 </script>
 </body>
