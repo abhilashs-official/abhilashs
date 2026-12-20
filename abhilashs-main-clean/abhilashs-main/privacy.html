@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy &amp; Cookies | Abhilash Sudevan</title>
+<meta name="description" content="Privacy and cookie information for the website of Abhilash Sudevan.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#3b2027">
+<link rel="canonical" href="https://abhilashs-official.github.io/abhilashs/privacy.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script>window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments)};</script>
+<script src="consent.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="./" aria-label="Abhilash Sudevan home"><span class="mono" aria-hidden="true">AS</span>Abhilash Sudevan</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">&#9776;</button>
+    <nav class="links" id="nav" aria-label="Main navigation">
+      <a href="./#about">About</a>
+      <a href="./#services">What I do</a>
+      <a href="./#mentorship">Mentorship</a>
+      <a href="./#faq">FAQ</a>
+      <a class="cta" href="./#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">Website information</p>
+      <h1>Privacy &amp; cookies</h1>
+      <p class="lead">Last updated: 19 December 2026</p>
+    </div>
+  </section>
+  <div class="wrap narrow page-body">
+    <article class="doc">
+      <p>This notice explains what information may be handled when you visit this website and how the optional analytics choice works. The site is a personal information page for Abhilash Sudevan; it does not have a contact form or user account. Its public team page lists the names of active team members who agreed to be listed; it does not show employee codes, customer counts or commission figures.</p>
+      <h2>Information and analytics</h2>
+      <p>Google Analytics loads only if you choose Accept or have previously accepted. It helps understand site visits and how people use the page. It may process the pages visited, the page address and referral or campaign details in that address, general device and browser information, approximate location, and interactions with the phone, email, WhatsApp, Instagram and YouTube links. Link interactions include the link destination and its visible label.</p>
+      <p>This website does not ask you to enter your name, phone number or email address. Please avoid including sensitive personal information in a message.</p>
+      <h2>Cookies and your choice</h2>
+      <p>Google Analytics may store or read analytics cookies in your browser after you accept. If you choose Decline, this site does not load Google Analytics or send analytics events. Your choice is saved in your browser's local storage as <code>ga_consent</code>; this preference is not an analytics cookie.</p>
+      <p>You can change your choice using Cookie settings in the footer. Declining stops future analytics, but does not automatically remove cookies saved before you changed your choice. You can clear local storage or cookies through your browser settings. Clearing the saved choice may cause the consent notice to appear again.</p>
+      <h2>When you contact me</h2>
+      <p>If you call, email or message me through an external service, I can see the information you choose to share and use it to respond to your enquiry. Your communications are also handled by the relevant service provider under its own terms and privacy notice.</p>
+      <h2>Third-party services and hosting</h2>
+      <p>This site is hosted by GitHub Pages. If you accept analytics, Google Analytics is provided by Google. Links to WhatsApp, Instagram and YouTube take you to services operated by other companies; their privacy practices apply when you use those services. This site does not control how those providers handle information.</p>
+      <h2>Questions or requests</h2>
+      <p>For a question about this notice or information you have shared directly with me, email <a href="mailto:abhilashsudevan.office@gmail.com">abhilashsudevan.office@gmail.com</a>.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>&copy; 2026 Abhilash Sudevan &middot; Kerala, India</span>
+    <div class="foot-links">
+      <a href="privacy.html">Privacy &amp; cookies</a>
+      <button type="button" id="cookie-settings">Cookie settings</button>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/917994947681?text=Hi%20Abhilash%2C%20I%27d%20like%20to%20learn%20more." target="_blank" rel="noopener noreferrer" aria-label="Chat with Abhilash on WhatsApp">Chat on WhatsApp</a>
+
+<div class="cookie" id="cookie" role="region" aria-label="Cookie notice" hidden>
+  <p>This site uses Google Analytics only if you accept. <a href="privacy.html">Privacy details</a></p>
+  <div class="btns"><button type="button" class="ok" id="cookie-accept">Accept</button><button type="button" class="no" id="cookie-decline">Decline</button></div>
+</div>
+<script>
+(function(){
+  var b=document.querySelector(".menu"),n=document.getElementById("nav");
+  function close(){n.classList.remove("open");b.setAttribute("aria-expanded","false");b.setAttribute("aria-label","Open menu");b.innerHTML="&#9776;"}
+  b.addEventListener("click",function(){
+    var o=n.classList.toggle("open");
+    b.setAttribute("aria-expanded",String(o));
+    b.setAttribute("aria-label",o?"Close menu":"Open menu");
+    b.innerHTML=o?"&times;":"&#9776;";
+  });
+  n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+})();
+</script>
+</body>
+</html>
